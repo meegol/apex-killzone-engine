@@ -1,25 +1,25 @@
 {
-  "last_updated": "2026-11-27 22:03:18 ET",
+  "last_updated": "2026-11-30 22:43:35 ET",
   "status": "ACTIVE",
   "execution_frequency": "Daily post-market (5:00 PM ET)",
   "target_rr": "1:4",
   "metrics": {
-    "total_trades": 193,
-    "win_rate": 44.6,
+    "total_trades": 195,
+    "win_rate": 44.1,
     "total_r": 77.37,
     "profit_factor": 2.38,
     "winning_trades": 86,
-    "losing_trades": 107
+    "losing_trades": 109
   },
   "symbol_summaries": {
     "NQ=F": {
       "symbol": "NQ=F",
-      "trades": 46,
+      "trades": 47,
       "win_rate": 4.3,
       "total_r": 12.64,
       "profit_factor": 2.1,
       "max_drawdown": 6.11,
-      "expectancy": 0.275
+      "expectancy": 0.269
     },
     "ES=F": {
       "symbol": "ES=F",
@@ -32,12 +32,12 @@
     },
     "MNQ=F": {
       "symbol": "MNQ=F",
-      "trades": 46,
-      "win_rate": 2.2,
+      "trades": 47,
+      "win_rate": 2.1,
       "total_r": 8.58,
       "profit_factor": 1.75,
       "max_drawdown": 6.11,
-      "expectancy": 0.187
+      "expectancy": 0.183
     },
     "MES=F": {
       "symbol": "MES=F",
@@ -328,57 +328,57 @@
     },
     {
       "trade": 47,
-      "date": "2026-09-25",
-      "symbol": "ES=F",
-      "cumulative_r": 11.6
+      "date": "2026-11-30",
+      "symbol": "NQ=F",
+      "cumulative_r": 12.6
     },
     {
       "trade": 48,
       "date": "2026-09-25",
       "symbol": "ES=F",
-      "cumulative_r": 10.6
+      "cumulative_r": 11.6
     },
     {
       "trade": 49,
       "date": "2026-09-25",
       "symbol": "ES=F",
-      "cumulative_r": 12.86
+      "cumulative_r": 10.6
     },
     {
       "trade": 50,
-      "date": "2026-09-29",
+      "date": "2026-09-25",
       "symbol": "ES=F",
-      "cumulative_r": 13.78
+      "cumulative_r": 12.86
     },
     {
       "trade": 51,
       "date": "2026-09-29",
       "symbol": "ES=F",
-      "cumulative_r": 14.7
+      "cumulative_r": 13.78
     },
     {
       "trade": 52,
       "date": "2026-09-29",
       "symbol": "ES=F",
-      "cumulative_r": 15.12
+      "cumulative_r": 14.7
     },
     {
       "trade": 53,
       "date": "2026-09-29",
       "symbol": "ES=F",
-      "cumulative_r": 15.68
+      "cumulative_r": 15.12
     },
     {
       "trade": 54,
-      "date": "2026-10-08",
+      "date": "2026-09-29",
       "symbol": "ES=F",
-      "cumulative_r": 14.68
+      "cumulative_r": 15.68
     },
     {
       "trade": 55,
       "date": "2026-10-08",
       "symbol": "ES=F",
-      "cumulative_r": 13.68
+      "cumulative_r": 14.68
     },
     {
       "trade": 56,
@@ -388,25 +388,25 @@
     },
     {
       "trade": 57,
-      "date": "2026-10-09",
+      "date": "2026-10-08",
       "symbol": "ES=F",
-      "cumulative_r": 12.68
+      "cumulative_r": 13.68
     },
     {
       "trade": 58,
       "date": "2026-10-09",
       "symbol": "ES=F",
-      "cumulative_r": 11.68
+      "cumulative_r": 12.68
     },
     {
       "trade": 59,
       "date": "2026-10-09",
       "symbol": "ES=F",
-      "cumulative_r": 10.68
+      "cumulative_r": 11.68
     },
     {
       "trade": 60,
-      "date": "2026-10-13",
+      "date": "2026-10-09",
       "symbol": "ES=F",
       "cumulative_r": 10.68
     },
@@ -418,15 +418,15 @@
     },
     {
       "trade": 62,
-      "date": "2026-10-15",
+      "date": "2026-10-13",
       "symbol": "ES=F",
-      "cumulative_r": 13.13
+      "cumulative_r": 10.68
     },
     {
       "trade": 63,
-      "date": "2026-10-19",
+      "date": "2026-10-15",
       "symbol": "ES=F",
-      "cumulative_r": 12.13
+      "cumulative_r": 13.13
     },
     {
       "trade": 64,
@@ -436,45 +436,45 @@
     },
     {
       "trade": 65,
-      "date": "2026-10-20",
+      "date": "2026-10-19",
       "symbol": "ES=F",
-      "cumulative_r": 13.2
+      "cumulative_r": 12.13
     },
     {
       "trade": 66,
       "date": "2026-10-20",
       "symbol": "ES=F",
-      "cumulative_r": 14.27
+      "cumulative_r": 13.2
     },
     {
       "trade": 67,
       "date": "2026-10-20",
       "symbol": "ES=F",
-      "cumulative_r": 15.34
+      "cumulative_r": 14.27
     },
     {
       "trade": 68,
       "date": "2026-10-20",
       "symbol": "ES=F",
-      "cumulative_r": 16.86
+      "cumulative_r": 15.34
     },
     {
       "trade": 69,
       "date": "2026-10-20",
       "symbol": "ES=F",
-      "cumulative_r": 18.09
+      "cumulative_r": 16.86
     },
     {
       "trade": 70,
-      "date": "2026-10-21",
+      "date": "2026-10-20",
       "symbol": "ES=F",
-      "cumulative_r": 17.09
+      "cumulative_r": 18.09
     },
     {
       "trade": 71,
       "date": "2026-10-21",
       "symbol": "ES=F",
-      "cumulative_r": 21.09
+      "cumulative_r": 17.09
     },
     {
       "trade": 72,
@@ -484,7 +484,7 @@
     },
     {
       "trade": 73,
-      "date": "2026-10-22",
+      "date": "2026-10-21",
       "symbol": "ES=F",
       "cumulative_r": 21.09
     },
@@ -492,17 +492,17 @@
       "trade": 74,
       "date": "2026-10-22",
       "symbol": "ES=F",
-      "cumulative_r": 21.84
+      "cumulative_r": 21.09
     },
     {
       "trade": 75,
       "date": "2026-10-22",
       "symbol": "ES=F",
-      "cumulative_r": 22.75
+      "cumulative_r": 21.84
     },
     {
       "trade": 76,
-      "date": "2026-10-28",
+      "date": "2026-10-22",
       "symbol": "ES=F",
       "cumulative_r": 22.75
     },
@@ -510,83 +510,83 @@
       "trade": 77,
       "date": "2026-10-28",
       "symbol": "ES=F",
-      "cumulative_r": 26.75
+      "cumulative_r": 22.75
     },
     {
       "trade": 78,
-      "date": "2026-10-29",
+      "date": "2026-10-28",
       "symbol": "ES=F",
-      "cumulative_r": 26.26
+      "cumulative_r": 26.75
     },
     {
       "trade": 79,
       "date": "2026-10-29",
       "symbol": "ES=F",
-      "cumulative_r": 25.26
+      "cumulative_r": 26.26
     },
     {
       "trade": 80,
       "date": "2026-10-29",
       "symbol": "ES=F",
-      "cumulative_r": 24.26
+      "cumulative_r": 25.26
     },
     {
       "trade": 81,
-      "date": "2026-11-12",
+      "date": "2026-10-29",
       "symbol": "ES=F",
-      "cumulative_r": 28.26
+      "cumulative_r": 24.26
     },
     {
       "trade": 82,
       "date": "2026-11-12",
       "symbol": "ES=F",
-      "cumulative_r": 28.89
+      "cumulative_r": 28.26
     },
     {
       "trade": 83,
-      "date": "2026-11-13",
+      "date": "2026-11-12",
       "symbol": "ES=F",
-      "cumulative_r": 30.39
+      "cumulative_r": 28.89
     },
     {
       "trade": 84,
       "date": "2026-11-13",
       "symbol": "ES=F",
-      "cumulative_r": 34.39
+      "cumulative_r": 30.39
     },
     {
       "trade": 85,
       "date": "2026-11-13",
       "symbol": "ES=F",
-      "cumulative_r": 38.39
+      "cumulative_r": 34.39
     },
     {
       "trade": 86,
-      "date": "2026-11-17",
+      "date": "2026-11-13",
       "symbol": "ES=F",
-      "cumulative_r": 37.39
+      "cumulative_r": 38.39
     },
     {
       "trade": 87,
       "date": "2026-11-17",
       "symbol": "ES=F",
-      "cumulative_r": 36.39
+      "cumulative_r": 37.39
     },
     {
       "trade": 88,
       "date": "2026-11-17",
       "symbol": "ES=F",
-      "cumulative_r": 35.39
+      "cumulative_r": 36.39
     },
     {
       "trade": 89,
-      "date": "2026-11-19",
+      "date": "2026-11-17",
       "symbol": "ES=F",
       "cumulative_r": 35.39
     },
     {
       "trade": 90,
-      "date": "2026-11-20",
+      "date": "2026-11-19",
       "symbol": "ES=F",
       "cumulative_r": 35.39
     },
@@ -594,7 +594,7 @@
       "trade": 91,
       "date": "2026-11-20",
       "symbol": "ES=F",
-      "cumulative_r": 39.39
+      "cumulative_r": 35.39
     },
     {
       "trade": 92,
@@ -604,7 +604,7 @@
     },
     {
       "trade": 93,
-      "date": "2026-11-27",
+      "date": "2026-11-20",
       "symbol": "ES=F",
       "cumulative_r": 39.39
     },
@@ -612,23 +612,23 @@
       "trade": 94,
       "date": "2026-11-27",
       "symbol": "ES=F",
-      "cumulative_r": 42.04
+      "cumulative_r": 39.39
     },
     {
       "trade": 95,
-      "date": "2026-09-24",
-      "symbol": "MNQ=F",
+      "date": "2026-11-27",
+      "symbol": "ES=F",
       "cumulative_r": 42.04
     },
     {
       "trade": 96,
       "date": "2026-09-24",
       "symbol": "MNQ=F",
-      "cumulative_r": 41.04
+      "cumulative_r": 42.04
     },
     {
       "trade": 97,
-      "date": "2026-09-25",
+      "date": "2026-09-24",
       "symbol": "MNQ=F",
       "cumulative_r": 41.04
     },
@@ -640,7 +640,7 @@
     },
     {
       "trade": 99,
-      "date": "2026-09-28",
+      "date": "2026-09-25",
       "symbol": "MNQ=F",
       "cumulative_r": 41.04
     },
@@ -658,33 +658,33 @@
     },
     {
       "trade": 102,
-      "date": "2026-10-08",
+      "date": "2026-09-28",
       "symbol": "MNQ=F",
-      "cumulative_r": 40.04
+      "cumulative_r": 41.04
     },
     {
       "trade": 103,
       "date": "2026-10-08",
       "symbol": "MNQ=F",
-      "cumulative_r": 39.04
+      "cumulative_r": 40.04
     },
     {
       "trade": 104,
       "date": "2026-10-08",
       "symbol": "MNQ=F",
-      "cumulative_r": 38.04
+      "cumulative_r": 39.04
     },
     {
       "trade": 105,
-      "date": "2026-10-13",
+      "date": "2026-10-08",
       "symbol": "MNQ=F",
-      "cumulative_r": 38.21
+      "cumulative_r": 38.04
     },
     {
       "trade": 106,
       "date": "2026-10-13",
       "symbol": "MNQ=F",
-      "cumulative_r": 38.38
+      "cumulative_r": 38.21
     },
     {
       "trade": 107,
@@ -694,49 +694,49 @@
     },
     {
       "trade": 108,
-      "date": "2026-10-15",
+      "date": "2026-10-13",
       "symbol": "MNQ=F",
-      "cumulative_r": 37.38
+      "cumulative_r": 38.38
     },
     {
       "trade": 109,
       "date": "2026-10-15",
       "symbol": "MNQ=F",
-      "cumulative_r": 36.38
+      "cumulative_r": 37.38
     },
     {
       "trade": 110,
+      "date": "2026-10-15",
+      "symbol": "MNQ=F",
+      "cumulative_r": 36.38
+    },
+    {
+      "trade": 111,
       "date": "2026-10-19",
       "symbol": "MNQ=F",
       "cumulative_r": 35.92
     },
     {
-      "trade": 111,
+      "trade": 112,
       "date": "2026-10-20",
       "symbol": "MNQ=F",
       "cumulative_r": 36.28
     },
     {
-      "trade": 112,
+      "trade": 113,
       "date": "2026-10-20",
       "symbol": "MNQ=F",
       "cumulative_r": 36.64
     },
     {
-      "trade": 113,
+      "trade": 114,
       "date": "2026-10-20",
       "symbol": "MNQ=F",
       "cumulative_r": 37.0
     },
     {
-      "trade": 114,
-      "date": "2026-10-20",
-      "symbol": "MNQ=F",
-      "cumulative_r": 37.44
-    },
-    {
       "trade": 115,
-      "date": "2026-10-21",
+      "date": "2026-10-20",
       "symbol": "MNQ=F",
       "cumulative_r": 37.44
     },
@@ -750,29 +750,29 @@
       "trade": 117,
       "date": "2026-10-21",
       "symbol": "MNQ=F",
-      "cumulative_r": 40.18
+      "cumulative_r": 37.44
     },
     {
       "trade": 118,
-      "date": "2026-10-22",
+      "date": "2026-10-21",
       "symbol": "MNQ=F",
-      "cumulative_r": 42.82
+      "cumulative_r": 40.18
     },
     {
       "trade": 119,
       "date": "2026-10-22",
       "symbol": "MNQ=F",
-      "cumulative_r": 44.96
+      "cumulative_r": 42.82
     },
     {
       "trade": 120,
       "date": "2026-10-22",
       "symbol": "MNQ=F",
-      "cumulative_r": 43.96
+      "cumulative_r": 44.96
     },
     {
       "trade": 121,
-      "date": "2026-10-23",
+      "date": "2026-10-22",
       "symbol": "MNQ=F",
       "cumulative_r": 43.96
     },
@@ -784,7 +784,7 @@
     },
     {
       "trade": 123,
-      "date": "2026-10-29",
+      "date": "2026-10-23",
       "symbol": "MNQ=F",
       "cumulative_r": 43.96
     },
@@ -792,17 +792,17 @@
       "trade": 124,
       "date": "2026-10-29",
       "symbol": "MNQ=F",
-      "cumulative_r": 42.96
+      "cumulative_r": 43.96
     },
     {
       "trade": 125,
       "date": "2026-10-29",
       "symbol": "MNQ=F",
-      "cumulative_r": 41.96
+      "cumulative_r": 42.96
     },
     {
       "trade": 126,
-      "date": "2026-11-02",
+      "date": "2026-10-29",
       "symbol": "MNQ=F",
       "cumulative_r": 41.96
     },
@@ -814,396 +814,408 @@
     },
     {
       "trade": 128,
+      "date": "2026-11-02",
+      "symbol": "MNQ=F",
+      "cumulative_r": 41.96
+    },
+    {
+      "trade": 129,
       "date": "2026-11-10",
       "symbol": "MNQ=F",
       "cumulative_r": 42.44
     },
     {
-      "trade": 129,
+      "trade": 130,
       "date": "2026-11-11",
       "symbol": "MNQ=F",
       "cumulative_r": 41.44
     },
     {
-      "trade": 130,
+      "trade": 131,
       "date": "2026-11-11",
       "symbol": "MNQ=F",
       "cumulative_r": 41.67
     },
     {
-      "trade": 131,
+      "trade": 132,
       "date": "2026-11-11",
       "symbol": "MNQ=F",
       "cumulative_r": 42.17
     },
     {
-      "trade": 132,
+      "trade": 133,
       "date": "2026-11-12",
       "symbol": "MNQ=F",
       "cumulative_r": 42.27
     },
     {
-      "trade": 133,
+      "trade": 134,
       "date": "2026-11-12",
       "symbol": "MNQ=F",
       "cumulative_r": 42.37
     },
     {
-      "trade": 134,
+      "trade": 135,
       "date": "2026-11-12",
       "symbol": "MNQ=F",
       "cumulative_r": 42.47
     },
     {
-      "trade": 135,
+      "trade": 136,
       "date": "2026-11-12",
       "symbol": "MNQ=F",
       "cumulative_r": 43.46
     },
     {
-      "trade": 136,
+      "trade": 137,
       "date": "2026-11-17",
       "symbol": "MNQ=F",
       "cumulative_r": 42.46
     },
     {
-      "trade": 137,
+      "trade": 138,
       "date": "2026-11-17",
       "symbol": "MNQ=F",
       "cumulative_r": 42.61
     },
     {
-      "trade": 138,
+      "trade": 139,
       "date": "2026-11-20",
       "symbol": "MNQ=F",
       "cumulative_r": 44.53
     },
     {
-      "trade": 139,
+      "trade": 140,
       "date": "2026-11-27",
       "symbol": "MNQ=F",
       "cumulative_r": 46.6
     },
     {
-      "trade": 140,
+      "trade": 141,
       "date": "2026-11-27",
       "symbol": "MNQ=F",
       "cumulative_r": 50.6
     },
     {
-      "trade": 141,
-      "date": "2026-09-22",
-      "symbol": "MES=F",
-      "cumulative_r": 50.79
-    },
-    {
       "trade": 142,
-      "date": "2026-09-22",
-      "symbol": "MES=F",
-      "cumulative_r": 49.79
+      "date": "2026-11-30",
+      "symbol": "MNQ=F",
+      "cumulative_r": 50.6
     },
     {
       "trade": 143,
       "date": "2026-09-22",
       "symbol": "MES=F",
-      "cumulative_r": 48.79
+      "cumulative_r": 50.79
     },
     {
       "trade": 144,
-      "date": "2026-09-25",
+      "date": "2026-09-22",
       "symbol": "MES=F",
-      "cumulative_r": 47.79
+      "cumulative_r": 49.79
     },
     {
       "trade": 145,
-      "date": "2026-09-25",
+      "date": "2026-09-22",
       "symbol": "MES=F",
-      "cumulative_r": 46.79
+      "cumulative_r": 48.79
     },
     {
       "trade": 146,
       "date": "2026-09-25",
       "symbol": "MES=F",
-      "cumulative_r": 48.97
+      "cumulative_r": 47.79
     },
     {
       "trade": 147,
-      "date": "2026-09-29",
+      "date": "2026-09-25",
       "symbol": "MES=F",
-      "cumulative_r": 49.92
+      "cumulative_r": 46.79
     },
     {
       "trade": 148,
-      "date": "2026-09-29",
+      "date": "2026-09-25",
       "symbol": "MES=F",
-      "cumulative_r": 50.87
+      "cumulative_r": 48.97
     },
     {
       "trade": 149,
       "date": "2026-09-29",
       "symbol": "MES=F",
-      "cumulative_r": 51.31
+      "cumulative_r": 49.92
     },
     {
       "trade": 150,
       "date": "2026-09-29",
       "symbol": "MES=F",
-      "cumulative_r": 51.89
+      "cumulative_r": 50.87
     },
     {
       "trade": 151,
-      "date": "2026-10-08",
+      "date": "2026-09-29",
       "symbol": "MES=F",
-      "cumulative_r": 51.89
+      "cumulative_r": 51.31
     },
     {
       "trade": 152,
-      "date": "2026-10-08",
+      "date": "2026-09-29",
       "symbol": "MES=F",
-      "cumulative_r": 50.89
+      "cumulative_r": 51.89
     },
     {
       "trade": 153,
       "date": "2026-10-08",
       "symbol": "MES=F",
-      "cumulative_r": 49.89
+      "cumulative_r": 51.89
     },
     {
       "trade": 154,
-      "date": "2026-10-09",
+      "date": "2026-10-08",
       "symbol": "MES=F",
-      "cumulative_r": 48.89
+      "cumulative_r": 50.89
     },
     {
       "trade": 155,
-      "date": "2026-10-09",
+      "date": "2026-10-08",
       "symbol": "MES=F",
-      "cumulative_r": 47.89
+      "cumulative_r": 49.89
     },
     {
       "trade": 156,
       "date": "2026-10-09",
       "symbol": "MES=F",
-      "cumulative_r": 46.89
+      "cumulative_r": 48.89
     },
     {
       "trade": 157,
+      "date": "2026-10-09",
+      "symbol": "MES=F",
+      "cumulative_r": 47.89
+    },
+    {
+      "trade": 158,
+      "date": "2026-10-09",
+      "symbol": "MES=F",
+      "cumulative_r": 46.89
+    },
+    {
+      "trade": 159,
       "date": "2026-10-13",
       "symbol": "MES=F",
       "cumulative_r": 46.89
     },
     {
-      "trade": 158,
+      "trade": 160,
       "date": "2026-10-13",
       "symbol": "MES=F",
       "cumulative_r": 45.89
     },
     {
-      "trade": 159,
+      "trade": 161,
       "date": "2026-10-15",
       "symbol": "MES=F",
       "cumulative_r": 48.2
     },
     {
-      "trade": 160,
+      "trade": 162,
       "date": "2026-10-15",
       "symbol": "MES=F",
       "cumulative_r": 50.51
     },
     {
-      "trade": 161,
+      "trade": 163,
       "date": "2026-10-19",
       "symbol": "MES=F",
       "cumulative_r": 50.51
     },
     {
-      "trade": 162,
-      "date": "2026-10-19",
-      "symbol": "MES=F",
-      "cumulative_r": 49.51
-    },
-    {
-      "trade": 163,
-      "date": "2026-10-19",
-      "symbol": "MES=F",
-      "cumulative_r": 49.51
-    },
-    {
       "trade": 164,
-      "date": "2026-10-20",
+      "date": "2026-10-19",
       "symbol": "MES=F",
-      "cumulative_r": 50.58
+      "cumulative_r": 49.51
     },
     {
       "trade": 165,
-      "date": "2026-10-20",
+      "date": "2026-10-19",
       "symbol": "MES=F",
-      "cumulative_r": 51.65
+      "cumulative_r": 49.51
     },
     {
       "trade": 166,
       "date": "2026-10-20",
       "symbol": "MES=F",
-      "cumulative_r": 52.72
+      "cumulative_r": 50.58
     },
     {
       "trade": 167,
       "date": "2026-10-20",
       "symbol": "MES=F",
-      "cumulative_r": 54.24
+      "cumulative_r": 51.65
     },
     {
       "trade": 168,
       "date": "2026-10-20",
       "symbol": "MES=F",
-      "cumulative_r": 55.49
+      "cumulative_r": 52.72
     },
     {
       "trade": 169,
-      "date": "2026-10-21",
+      "date": "2026-10-20",
       "symbol": "MES=F",
-      "cumulative_r": 54.49
+      "cumulative_r": 54.24
     },
     {
       "trade": 170,
-      "date": "2026-10-21",
+      "date": "2026-10-20",
       "symbol": "MES=F",
-      "cumulative_r": 58.49
+      "cumulative_r": 55.49
     },
     {
       "trade": 171,
       "date": "2026-10-21",
       "symbol": "MES=F",
-      "cumulative_r": 58.49
+      "cumulative_r": 54.49
     },
     {
       "trade": 172,
-      "date": "2026-10-22",
+      "date": "2026-10-21",
       "symbol": "MES=F",
       "cumulative_r": 58.49
     },
     {
       "trade": 173,
-      "date": "2026-10-22",
+      "date": "2026-10-21",
       "symbol": "MES=F",
-      "cumulative_r": 59.32
+      "cumulative_r": 58.49
     },
     {
       "trade": 174,
       "date": "2026-10-22",
       "symbol": "MES=F",
-      "cumulative_r": 59.32
+      "cumulative_r": 58.49
     },
     {
       "trade": 175,
-      "date": "2026-10-28",
+      "date": "2026-10-22",
       "symbol": "MES=F",
       "cumulative_r": 59.32
     },
     {
       "trade": 176,
+      "date": "2026-10-22",
+      "symbol": "MES=F",
+      "cumulative_r": 59.32
+    },
+    {
+      "trade": 177,
+      "date": "2026-10-28",
+      "symbol": "MES=F",
+      "cumulative_r": 59.32
+    },
+    {
+      "trade": 178,
       "date": "2026-10-28",
       "symbol": "MES=F",
       "cumulative_r": 63.32
     },
     {
-      "trade": 177,
+      "trade": 179,
       "date": "2026-10-29",
       "symbol": "MES=F",
       "cumulative_r": 62.84
     },
     {
-      "trade": 178,
+      "trade": 180,
       "date": "2026-10-29",
       "symbol": "MES=F",
       "cumulative_r": 61.84
     },
     {
-      "trade": 179,
+      "trade": 181,
       "date": "2026-10-29",
       "symbol": "MES=F",
       "cumulative_r": 60.84
     },
     {
-      "trade": 180,
+      "trade": 182,
       "date": "2026-11-12",
       "symbol": "MES=F",
       "cumulative_r": 64.84
     },
     {
-      "trade": 181,
+      "trade": 183,
       "date": "2026-11-12",
       "symbol": "MES=F",
       "cumulative_r": 65.49
     },
     {
-      "trade": 182,
+      "trade": 184,
       "date": "2026-11-13",
       "symbol": "MES=F",
       "cumulative_r": 69.49
     },
     {
-      "trade": 183,
+      "trade": 185,
       "date": "2026-11-13",
       "symbol": "MES=F",
       "cumulative_r": 73.49
     },
     {
-      "trade": 184,
+      "trade": 186,
       "date": "2026-11-17",
       "symbol": "MES=F",
       "cumulative_r": 72.49
     },
     {
-      "trade": 185,
+      "trade": 187,
       "date": "2026-11-17",
       "symbol": "MES=F",
       "cumulative_r": 71.49
     },
     {
-      "trade": 186,
+      "trade": 188,
       "date": "2026-11-17",
       "symbol": "MES=F",
       "cumulative_r": 72.63
     },
     {
-      "trade": 187,
+      "trade": 189,
       "date": "2026-11-17",
       "symbol": "MES=F",
       "cumulative_r": 71.63
     },
     {
-      "trade": 188,
+      "trade": 190,
       "date": "2026-11-19",
       "symbol": "MES=F",
       "cumulative_r": 71.63
     },
     {
-      "trade": 189,
+      "trade": 191,
       "date": "2026-11-20",
       "symbol": "MES=F",
       "cumulative_r": 71.63
     },
     {
-      "trade": 190,
+      "trade": 192,
       "date": "2026-11-20",
       "symbol": "MES=F",
       "cumulative_r": 75.63
     },
     {
-      "trade": 191,
+      "trade": 193,
       "date": "2026-11-20",
       "symbol": "MES=F",
       "cumulative_r": 74.63
     },
     {
-      "trade": 192,
+      "trade": 194,
       "date": "2026-11-27",
       "symbol": "MES=F",
       "cumulative_r": 74.63
     },
     {
-      "trade": 193,
+      "trade": 195,
       "date": "2026-11-27",
       "symbol": "MES=F",
       "cumulative_r": 77.29
@@ -1211,7 +1223,7 @@
   ],
   "recent_feed": [
     {
-      "id": 193,
+      "id": 195,
       "date": "2026-11-27",
       "entry_time": "2026-11-27 10:25 ET",
       "exit_time": "2026-11-27 12:55 ET",
@@ -1610,7 +1622,7 @@
       ]
     },
     {
-      "id": 192,
+      "id": 194,
       "date": "2026-11-27",
       "entry_time": "2026-11-27 09:45 ET",
       "exit_time": "2026-11-27 09:50 ET",
@@ -2009,7 +2021,7 @@
       ]
     },
     {
-      "id": 191,
+      "id": 193,
       "date": "2026-11-20",
       "entry_time": "2026-11-20 09:55 ET",
       "exit_time": "2026-11-20 10:00 ET",
@@ -2822,7 +2834,7 @@
       ]
     },
     {
-      "id": 190,
+      "id": 192,
       "date": "2026-11-20",
       "entry_time": "2026-11-20 10:15 ET",
       "exit_time": "2026-11-20 14:30 ET",
@@ -3635,7 +3647,7 @@
       ]
     },
     {
-      "id": 189,
+      "id": 191,
       "date": "2026-11-20",
       "entry_time": "2026-11-20 09:35 ET",
       "exit_time": "2026-11-20 09:40 ET",
@@ -4448,7 +4460,7 @@
       ]
     },
     {
-      "id": 188,
+      "id": 190,
       "date": "2026-11-19",
       "entry_time": "2026-11-19 09:30 ET",
       "exit_time": "2026-11-19 09:35 ET",
@@ -5261,7 +5273,7 @@
       ]
     },
     {
-      "id": 187,
+      "id": 189,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:40 ET",
       "exit_time": "2026-11-17 09:50 ET",
@@ -6074,7 +6086,7 @@
       ]
     },
     {
-      "id": 186,
+      "id": 188,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 10:05 ET",
       "exit_time": "2026-11-17 16:00 ET",
@@ -6887,7 +6899,7 @@
       ]
     },
     {
-      "id": 185,
+      "id": 187,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:30 ET",
       "exit_time": "2026-11-17 09:55 ET",
@@ -7700,7 +7712,7 @@
       ]
     },
     {
-      "id": 184,
+      "id": 186,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:30 ET",
       "exit_time": "2026-11-17 09:35 ET",
@@ -8513,7 +8525,7 @@
       ]
     },
     {
-      "id": 183,
+      "id": 185,
       "date": "2026-11-13",
       "entry_time": "2026-11-13 09:30 ET",
       "exit_time": "2026-11-13 10:10 ET",
@@ -9326,7 +9338,7 @@
       ]
     },
     {
-      "id": 182,
+      "id": 184,
       "date": "2026-11-13",
       "entry_time": "2026-11-13 09:30 ET",
       "exit_time": "2026-11-13 10:00 ET",
@@ -10139,7 +10151,7 @@
       ]
     },
     {
-      "id": 181,
+      "id": 183,
       "date": "2026-11-12",
       "entry_time": "2026-11-12 10:05 ET",
       "exit_time": "2026-11-12 16:00 ET",
@@ -10952,7 +10964,7 @@
       ]
     },
     {
-      "id": 180,
+      "id": 182,
       "date": "2026-11-12",
       "entry_time": "2026-11-12 09:30 ET",
       "exit_time": "2026-11-12 11:05 ET",
@@ -11765,7 +11777,7 @@
       ]
     },
     {
-      "id": 179,
+      "id": 181,
       "date": "2026-10-29",
       "entry_time": "2026-10-29 10:00 ET",
       "exit_time": "2026-10-29 13:45 ET",
@@ -49151,6 +49163,819 @@
     },
     {
       "id": 47,
+      "date": "2026-11-30",
+      "entry_time": "2026-11-30 10:50 ET",
+      "exit_time": "2026-11-30 10:55 ET",
+      "symbol": "NQ=F",
+      "direction": "SHORT",
+      "entry": 27067.5,
+      "exit": 27067.5,
+      "sl": 27079.52,
+      "tp": 27019.4,
+      "risk_pts": 12.03,
+      "outcome": "BE",
+      "pnl_r": 0.0,
+      "reason": "1H FVG Tap (bearish)",
+      "trigger": "1H FVG",
+      "confirmation": "FVG",
+      "cumulative_r": 12.6,
+      "bars": [
+        {
+          "time": 1796047200,
+          "time_str": "09:00",
+          "full_time": "2026-11-30 09:00 ET",
+          "open": 26916.0,
+          "high": 26927.75,
+          "low": 26886.25,
+          "close": 26918.5
+        },
+        {
+          "time": 1796047500,
+          "time_str": "09:05",
+          "full_time": "2026-11-30 09:05 ET",
+          "open": 26919.75,
+          "high": 26924.25,
+          "low": 26900.25,
+          "close": 26917.25
+        },
+        {
+          "time": 1796047800,
+          "time_str": "09:10",
+          "full_time": "2026-11-30 09:10 ET",
+          "open": 26917.25,
+          "high": 26938.0,
+          "low": 26909.25,
+          "close": 26918.25
+        },
+        {
+          "time": 1796048100,
+          "time_str": "09:15",
+          "full_time": "2026-11-30 09:15 ET",
+          "open": 26919.25,
+          "high": 26942.75,
+          "low": 26910.0,
+          "close": 26942.75
+        },
+        {
+          "time": 1796048400,
+          "time_str": "09:20",
+          "full_time": "2026-11-30 09:20 ET",
+          "open": 26939.0,
+          "high": 26960.25,
+          "low": 26932.25,
+          "close": 26956.0
+        },
+        {
+          "time": 1796048700,
+          "time_str": "09:25",
+          "full_time": "2026-11-30 09:25 ET",
+          "open": 26956.25,
+          "high": 27014.25,
+          "low": 26935.5,
+          "close": 26997.0
+        },
+        {
+          "time": 1796049000,
+          "time_str": "09:30",
+          "full_time": "2026-11-30 09:30 ET",
+          "open": 26995.75,
+          "high": 27064.0,
+          "low": 26929.75,
+          "close": 27027.75
+        },
+        {
+          "time": 1796049300,
+          "time_str": "09:35",
+          "full_time": "2026-11-30 09:35 ET",
+          "open": 27026.5,
+          "high": 27100.0,
+          "low": 26985.75,
+          "close": 27007.75
+        },
+        {
+          "time": 1796049600,
+          "time_str": "09:40",
+          "full_time": "2026-11-30 09:40 ET",
+          "open": 27007.5,
+          "high": 27051.5,
+          "low": 26961.5,
+          "close": 27023.5
+        },
+        {
+          "time": 1796049900,
+          "time_str": "09:45",
+          "full_time": "2026-11-30 09:45 ET",
+          "open": 27020.0,
+          "high": 27085.0,
+          "low": 26999.75,
+          "close": 27042.25
+        },
+        {
+          "time": 1796050200,
+          "time_str": "09:50",
+          "full_time": "2026-11-30 09:50 ET",
+          "open": 27043.25,
+          "high": 27081.5,
+          "low": 26970.25,
+          "close": 27035.75
+        },
+        {
+          "time": 1796050500,
+          "time_str": "09:55",
+          "full_time": "2026-11-30 09:55 ET",
+          "open": 27034.25,
+          "high": 27044.75,
+          "low": 26953.0,
+          "close": 26957.0
+        },
+        {
+          "time": 1796050800,
+          "time_str": "10:00",
+          "full_time": "2026-11-30 10:00 ET",
+          "open": 26960.0,
+          "high": 27044.25,
+          "low": 26933.5,
+          "close": 26967.5
+        },
+        {
+          "time": 1796051100,
+          "time_str": "10:05",
+          "full_time": "2026-11-30 10:05 ET",
+          "open": 26969.5,
+          "high": 27023.0,
+          "low": 26945.0,
+          "close": 26949.0
+        },
+        {
+          "time": 1796051400,
+          "time_str": "10:10",
+          "full_time": "2026-11-30 10:10 ET",
+          "open": 26947.75,
+          "high": 26977.0,
+          "low": 26919.25,
+          "close": 26925.0
+        },
+        {
+          "time": 1796051700,
+          "time_str": "10:15",
+          "full_time": "2026-11-30 10:15 ET",
+          "open": 26921.25,
+          "high": 27008.75,
+          "low": 26902.0,
+          "close": 26981.75
+        },
+        {
+          "time": 1796052000,
+          "time_str": "10:20",
+          "full_time": "2026-11-30 10:20 ET",
+          "open": 26984.0,
+          "high": 27027.75,
+          "low": 26966.75,
+          "close": 26987.5
+        },
+        {
+          "time": 1796052300,
+          "time_str": "10:25",
+          "full_time": "2026-11-30 10:25 ET",
+          "open": 26987.25,
+          "high": 26992.5,
+          "low": 26941.25,
+          "close": 26973.25
+        },
+        {
+          "time": 1796052600,
+          "time_str": "10:30",
+          "full_time": "2026-11-30 10:30 ET",
+          "open": 26973.5,
+          "high": 26981.5,
+          "low": 26892.75,
+          "close": 26943.25
+        },
+        {
+          "time": 1796052900,
+          "time_str": "10:35",
+          "full_time": "2026-11-30 10:35 ET",
+          "open": 26942.25,
+          "high": 27052.75,
+          "low": 26921.25,
+          "close": 27022.0
+        },
+        {
+          "time": 1796053200,
+          "time_str": "10:40",
+          "full_time": "2026-11-30 10:40 ET",
+          "open": 27019.75,
+          "high": 27038.75,
+          "low": 26985.0,
+          "close": 27018.5
+        },
+        {
+          "time": 1796053500,
+          "time_str": "10:45",
+          "full_time": "2026-11-30 10:45 ET",
+          "open": 27017.5,
+          "high": 27053.5,
+          "low": 26996.0,
+          "close": 27046.5
+        },
+        {
+          "time": 1796053800,
+          "time_str": "10:50",
+          "full_time": "2026-11-30 10:50 ET",
+          "open": 27044.25,
+          "high": 27070.5,
+          "low": 27020.75,
+          "close": 27067.5
+        },
+        {
+          "time": 1796054100,
+          "time_str": "10:55",
+          "full_time": "2026-11-30 10:55 ET",
+          "open": 27072.0,
+          "high": 27091.0,
+          "low": 27034.0,
+          "close": 27034.25
+        },
+        {
+          "time": 1796054400,
+          "time_str": "11:00",
+          "full_time": "2026-11-30 11:00 ET",
+          "open": 27034.25,
+          "high": 27044.25,
+          "low": 26971.75,
+          "close": 27016.75
+        },
+        {
+          "time": 1796054700,
+          "time_str": "11:05",
+          "full_time": "2026-11-30 11:05 ET",
+          "open": 27017.0,
+          "high": 27046.5,
+          "low": 26985.5,
+          "close": 27026.75
+        },
+        {
+          "time": 1796055000,
+          "time_str": "11:10",
+          "full_time": "2026-11-30 11:10 ET",
+          "open": 27023.75,
+          "high": 27094.25,
+          "low": 27012.0,
+          "close": 27089.25
+        },
+        {
+          "time": 1796055300,
+          "time_str": "11:15",
+          "full_time": "2026-11-30 11:15 ET",
+          "open": 27087.5,
+          "high": 27141.25,
+          "low": 27058.75,
+          "close": 27113.5
+        },
+        {
+          "time": 1796055600,
+          "time_str": "11:20",
+          "full_time": "2026-11-30 11:20 ET",
+          "open": 27114.5,
+          "high": 27130.0,
+          "low": 27068.75,
+          "close": 27072.25
+        },
+        {
+          "time": 1796055900,
+          "time_str": "11:25",
+          "full_time": "2026-11-30 11:25 ET",
+          "open": 27073.5,
+          "high": 27086.25,
+          "low": 27002.0,
+          "close": 27010.0
+        },
+        {
+          "time": 1796056200,
+          "time_str": "11:30",
+          "full_time": "2026-11-30 11:30 ET",
+          "open": 27013.75,
+          "high": 27035.75,
+          "low": 27005.75,
+          "close": 27016.75
+        },
+        {
+          "time": 1796056500,
+          "time_str": "11:35",
+          "full_time": "2026-11-30 11:35 ET",
+          "open": 27018.0,
+          "high": 27044.0,
+          "low": 26978.25,
+          "close": 26995.75
+        },
+        {
+          "time": 1796056800,
+          "time_str": "11:40",
+          "full_time": "2026-11-30 11:40 ET",
+          "open": 26994.25,
+          "high": 27021.0,
+          "low": 26964.0,
+          "close": 26981.5
+        },
+        {
+          "time": 1796057100,
+          "time_str": "11:45",
+          "full_time": "2026-11-30 11:45 ET",
+          "open": 26981.5,
+          "high": 27019.0,
+          "low": 26973.0,
+          "close": 26992.5
+        },
+        {
+          "time": 1796057400,
+          "time_str": "11:50",
+          "full_time": "2026-11-30 11:50 ET",
+          "open": 26992.5,
+          "high": 27037.0,
+          "low": 26977.25,
+          "close": 27034.25
+        },
+        {
+          "time": 1796057700,
+          "time_str": "11:55",
+          "full_time": "2026-11-30 11:55 ET",
+          "open": 27032.75,
+          "high": 27085.25,
+          "low": 27030.0,
+          "close": 27057.5
+        },
+        {
+          "time": 1796058000,
+          "time_str": "12:00",
+          "full_time": "2026-11-30 12:00 ET",
+          "open": 27056.25,
+          "high": 27071.25,
+          "low": 27032.5,
+          "close": 27058.5
+        },
+        {
+          "time": 1796058300,
+          "time_str": "12:05",
+          "full_time": "2026-11-30 12:05 ET",
+          "open": 27062.0,
+          "high": 27093.25,
+          "low": 27058.25,
+          "close": 27090.5
+        },
+        {
+          "time": 1796058600,
+          "time_str": "12:10",
+          "full_time": "2026-11-30 12:10 ET",
+          "open": 27091.0,
+          "high": 27139.0,
+          "low": 27081.5,
+          "close": 27129.25
+        },
+        {
+          "time": 1796058900,
+          "time_str": "12:15",
+          "full_time": "2026-11-30 12:15 ET",
+          "open": 27131.0,
+          "high": 27146.25,
+          "low": 27111.25,
+          "close": 27123.25
+        },
+        {
+          "time": 1796059200,
+          "time_str": "12:20",
+          "full_time": "2026-11-30 12:20 ET",
+          "open": 27122.5,
+          "high": 27138.75,
+          "low": 27093.75,
+          "close": 27137.75
+        },
+        {
+          "time": 1796059500,
+          "time_str": "12:25",
+          "full_time": "2026-11-30 12:25 ET",
+          "open": 27136.0,
+          "high": 27148.75,
+          "low": 27098.5,
+          "close": 27109.0
+        },
+        {
+          "time": 1796059800,
+          "time_str": "12:30",
+          "full_time": "2026-11-30 12:30 ET",
+          "open": 27108.75,
+          "high": 27111.0,
+          "low": 27080.0,
+          "close": 27090.5
+        },
+        {
+          "time": 1796060100,
+          "time_str": "12:35",
+          "full_time": "2026-11-30 12:35 ET",
+          "open": 27089.5,
+          "high": 27118.75,
+          "low": 27074.75,
+          "close": 27111.5
+        },
+        {
+          "time": 1796060400,
+          "time_str": "12:40",
+          "full_time": "2026-11-30 12:40 ET",
+          "open": 27111.75,
+          "high": 27125.0,
+          "low": 27104.0,
+          "close": 27120.5
+        },
+        {
+          "time": 1796060700,
+          "time_str": "12:45",
+          "full_time": "2026-11-30 12:45 ET",
+          "open": 27121.0,
+          "high": 27126.25,
+          "low": 27083.5,
+          "close": 27103.25
+        },
+        {
+          "time": 1796061000,
+          "time_str": "12:50",
+          "full_time": "2026-11-30 12:50 ET",
+          "open": 27109.5,
+          "high": 27193.5,
+          "low": 27102.5,
+          "close": 27187.75
+        },
+        {
+          "time": 1796061300,
+          "time_str": "12:55",
+          "full_time": "2026-11-30 12:55 ET",
+          "open": 27188.25,
+          "high": 27226.0,
+          "low": 27171.5,
+          "close": 27198.25
+        },
+        {
+          "time": 1796061600,
+          "time_str": "13:00",
+          "full_time": "2026-11-30 13:00 ET",
+          "open": 27198.75,
+          "high": 27208.75,
+          "low": 27164.25,
+          "close": 27176.75
+        },
+        {
+          "time": 1796061900,
+          "time_str": "13:05",
+          "full_time": "2026-11-30 13:05 ET",
+          "open": 27175.75,
+          "high": 27208.75,
+          "low": 27155.25,
+          "close": 27197.75
+        },
+        {
+          "time": 1796062200,
+          "time_str": "13:10",
+          "full_time": "2026-11-30 13:10 ET",
+          "open": 27196.75,
+          "high": 27198.75,
+          "low": 27148.0,
+          "close": 27157.25
+        },
+        {
+          "time": 1796062500,
+          "time_str": "13:15",
+          "full_time": "2026-11-30 13:15 ET",
+          "open": 27158.5,
+          "high": 27238.0,
+          "low": 27144.5,
+          "close": 27226.5
+        },
+        {
+          "time": 1796062800,
+          "time_str": "13:20",
+          "full_time": "2026-11-30 13:20 ET",
+          "open": 27228.5,
+          "high": 27233.75,
+          "low": 27180.75,
+          "close": 27198.0
+        },
+        {
+          "time": 1796063100,
+          "time_str": "13:25",
+          "full_time": "2026-11-30 13:25 ET",
+          "open": 27197.75,
+          "high": 27212.25,
+          "low": 27166.75,
+          "close": 27174.25
+        },
+        {
+          "time": 1796063400,
+          "time_str": "13:30",
+          "full_time": "2026-11-30 13:30 ET",
+          "open": 27174.5,
+          "high": 27189.0,
+          "low": 27124.75,
+          "close": 27144.25
+        },
+        {
+          "time": 1796063700,
+          "time_str": "13:35",
+          "full_time": "2026-11-30 13:35 ET",
+          "open": 27145.0,
+          "high": 27159.25,
+          "low": 27108.25,
+          "close": 27141.0
+        },
+        {
+          "time": 1796064000,
+          "time_str": "13:40",
+          "full_time": "2026-11-30 13:40 ET",
+          "open": 27141.25,
+          "high": 27170.25,
+          "low": 27140.25,
+          "close": 27157.75
+        },
+        {
+          "time": 1796064300,
+          "time_str": "13:45",
+          "full_time": "2026-11-30 13:45 ET",
+          "open": 27158.25,
+          "high": 27159.5,
+          "low": 27130.75,
+          "close": 27137.0
+        },
+        {
+          "time": 1796064600,
+          "time_str": "13:50",
+          "full_time": "2026-11-30 13:50 ET",
+          "open": 27139.0,
+          "high": 27172.0,
+          "low": 27136.25,
+          "close": 27150.25
+        },
+        {
+          "time": 1796064900,
+          "time_str": "13:55",
+          "full_time": "2026-11-30 13:55 ET",
+          "open": 27150.0,
+          "high": 27155.25,
+          "low": 27101.75,
+          "close": 27102.0
+        },
+        {
+          "time": 1796065200,
+          "time_str": "14:00",
+          "full_time": "2026-11-30 14:00 ET",
+          "open": 27104.5,
+          "high": 27161.75,
+          "low": 27102.75,
+          "close": 27156.5
+        },
+        {
+          "time": 1796065500,
+          "time_str": "14:05",
+          "full_time": "2026-11-30 14:05 ET",
+          "open": 27157.25,
+          "high": 27163.25,
+          "low": 27136.0,
+          "close": 27146.0
+        },
+        {
+          "time": 1796065800,
+          "time_str": "14:10",
+          "full_time": "2026-11-30 14:10 ET",
+          "open": 27149.5,
+          "high": 27160.75,
+          "low": 27142.5,
+          "close": 27143.25
+        },
+        {
+          "time": 1796066100,
+          "time_str": "14:15",
+          "full_time": "2026-11-30 14:15 ET",
+          "open": 27140.75,
+          "high": 27164.25,
+          "low": 27128.0,
+          "close": 27134.5
+        },
+        {
+          "time": 1796066400,
+          "time_str": "14:20",
+          "full_time": "2026-11-30 14:20 ET",
+          "open": 27133.25,
+          "high": 27140.75,
+          "low": 27111.75,
+          "close": 27115.75
+        },
+        {
+          "time": 1796066700,
+          "time_str": "14:25",
+          "full_time": "2026-11-30 14:25 ET",
+          "open": 27116.5,
+          "high": 27138.5,
+          "low": 27110.5,
+          "close": 27138.5
+        },
+        {
+          "time": 1796067000,
+          "time_str": "14:30",
+          "full_time": "2026-11-30 14:30 ET",
+          "open": 27137.75,
+          "high": 27155.0,
+          "low": 27134.75,
+          "close": 27151.75
+        },
+        {
+          "time": 1796067300,
+          "time_str": "14:35",
+          "full_time": "2026-11-30 14:35 ET",
+          "open": 27150.0,
+          "high": 27159.5,
+          "low": 27116.0,
+          "close": 27132.0
+        },
+        {
+          "time": 1796067600,
+          "time_str": "14:40",
+          "full_time": "2026-11-30 14:40 ET",
+          "open": 27131.0,
+          "high": 27142.0,
+          "low": 27113.5,
+          "close": 27120.25
+        },
+        {
+          "time": 1796067900,
+          "time_str": "14:45",
+          "full_time": "2026-11-30 14:45 ET",
+          "open": 27119.25,
+          "high": 27126.25,
+          "low": 27088.25,
+          "close": 27110.5
+        },
+        {
+          "time": 1796068200,
+          "time_str": "14:50",
+          "full_time": "2026-11-30 14:50 ET",
+          "open": 27110.5,
+          "high": 27146.0,
+          "low": 27098.25,
+          "close": 27129.0
+        },
+        {
+          "time": 1796068500,
+          "time_str": "14:55",
+          "full_time": "2026-11-30 14:55 ET",
+          "open": 27126.5,
+          "high": 27143.0,
+          "low": 27097.0,
+          "close": 27110.5
+        },
+        {
+          "time": 1796068800,
+          "time_str": "15:00",
+          "full_time": "2026-11-30 15:00 ET",
+          "open": 27111.0,
+          "high": 27140.25,
+          "low": 27107.25,
+          "close": 27126.75
+        },
+        {
+          "time": 1796069100,
+          "time_str": "15:05",
+          "full_time": "2026-11-30 15:05 ET",
+          "open": 27127.25,
+          "high": 27128.25,
+          "low": 27078.0,
+          "close": 27084.0
+        },
+        {
+          "time": 1796069400,
+          "time_str": "15:10",
+          "full_time": "2026-11-30 15:10 ET",
+          "open": 27083.0,
+          "high": 27097.25,
+          "low": 27073.5,
+          "close": 27096.0
+        },
+        {
+          "time": 1796069700,
+          "time_str": "15:15",
+          "full_time": "2026-11-30 15:15 ET",
+          "open": 27095.25,
+          "high": 27111.75,
+          "low": 27085.5,
+          "close": 27096.5
+        },
+        {
+          "time": 1796070000,
+          "time_str": "15:20",
+          "full_time": "2026-11-30 15:20 ET",
+          "open": 27095.75,
+          "high": 27130.75,
+          "low": 27091.75,
+          "close": 27130.5
+        },
+        {
+          "time": 1796070300,
+          "time_str": "15:25",
+          "full_time": "2026-11-30 15:25 ET",
+          "open": 27130.0,
+          "high": 27135.25,
+          "low": 27097.0,
+          "close": 27101.25
+        },
+        {
+          "time": 1796070600,
+          "time_str": "15:30",
+          "full_time": "2026-11-30 15:30 ET",
+          "open": 27099.0,
+          "high": 27147.25,
+          "low": 27098.25,
+          "close": 27146.5
+        },
+        {
+          "time": 1796070900,
+          "time_str": "15:35",
+          "full_time": "2026-11-30 15:35 ET",
+          "open": 27147.75,
+          "high": 27164.25,
+          "low": 27133.75,
+          "close": 27140.0
+        },
+        {
+          "time": 1796071200,
+          "time_str": "15:40",
+          "full_time": "2026-11-30 15:40 ET",
+          "open": 27140.5,
+          "high": 27185.0,
+          "low": 27136.75,
+          "close": 27179.0
+        },
+        {
+          "time": 1796071500,
+          "time_str": "15:45",
+          "full_time": "2026-11-30 15:45 ET",
+          "open": 27179.0,
+          "high": 27183.25,
+          "low": 27127.25,
+          "close": 27128.0
+        },
+        {
+          "time": 1796071800,
+          "time_str": "15:50",
+          "full_time": "2026-11-30 15:50 ET",
+          "open": 27128.75,
+          "high": 27239.5,
+          "low": 27126.75,
+          "close": 27185.0
+        },
+        {
+          "time": 1796072100,
+          "time_str": "15:55",
+          "full_time": "2026-11-30 15:55 ET",
+          "open": 27185.5,
+          "high": 27186.5,
+          "low": 27076.25,
+          "close": 27083.75
+        },
+        {
+          "time": 1796072400,
+          "time_str": "16:00",
+          "full_time": "2026-11-30 16:00 ET",
+          "open": 27084.25,
+          "high": 27097.5,
+          "low": 27022.5,
+          "close": 27065.0
+        },
+        {
+          "time": 1796072700,
+          "time_str": "16:05",
+          "full_time": "2026-11-30 16:05 ET",
+          "open": 27067.0,
+          "high": 27089.5,
+          "low": 27049.75,
+          "close": 27067.25
+        },
+        {
+          "time": 1796073000,
+          "time_str": "16:10",
+          "full_time": "2026-11-30 16:10 ET",
+          "open": 27067.5,
+          "high": 27089.0,
+          "low": 27052.75,
+          "close": 27053.5
+        },
+        {
+          "time": 1796073300,
+          "time_str": "16:15",
+          "full_time": "2026-11-30 16:15 ET",
+          "open": 27052.0,
+          "high": 27095.25,
+          "low": 27048.25,
+          "close": 27090.25
+        }
+      ]
+    },
+    {
+      "id": 48,
       "date": "2026-09-25",
       "entry_time": "2026-09-25 10:00 ET",
       "exit_time": "2026-09-25 10:05 ET",
@@ -49963,7 +50788,7 @@
       ]
     },
     {
-      "id": 48,
+      "id": 49,
       "date": "2026-09-25",
       "entry_time": "2026-09-25 10:05 ET",
       "exit_time": "2026-09-25 10:15 ET",
@@ -50776,7 +51601,7 @@
       ]
     },
     {
-      "id": 49,
+      "id": 50,
       "date": "2026-09-25",
       "entry_time": "2026-09-25 10:15 ET",
       "exit_time": "2026-09-25 16:00 ET",
@@ -51589,7 +52414,7 @@
       ]
     },
     {
-      "id": 50,
+      "id": 51,
       "date": "2026-09-29",
       "entry_time": "2026-09-29 09:35 ET",
       "exit_time": "2026-09-29 16:00 ET",
@@ -52402,7 +53227,7 @@
       ]
     },
     {
-      "id": 51,
+      "id": 52,
       "date": "2026-09-29",
       "entry_time": "2026-09-29 09:35 ET",
       "exit_time": "2026-09-29 16:00 ET",
@@ -53215,7 +54040,7 @@
       ]
     },
     {
-      "id": 52,
+      "id": 53,
       "date": "2026-09-29",
       "entry_time": "2026-09-29 09:30 ET",
       "exit_time": "2026-09-29 16:00 ET",
@@ -54028,7 +54853,7 @@
       ]
     },
     {
-      "id": 53,
+      "id": 54,
       "date": "2026-09-29",
       "entry_time": "2026-09-29 09:30 ET",
       "exit_time": "2026-09-29 16:00 ET",
@@ -54841,7 +55666,7 @@
       ]
     },
     {
-      "id": 54,
+      "id": 55,
       "date": "2026-10-08",
       "entry_time": "2026-10-08 10:00 ET",
       "exit_time": "2026-10-08 10:20 ET",
@@ -55654,7 +56479,7 @@
       ]
     },
     {
-      "id": 55,
+      "id": 56,
       "date": "2026-10-08",
       "entry_time": "2026-10-08 10:05 ET",
       "exit_time": "2026-10-08 10:10 ET",
@@ -56467,7 +57292,7 @@
       ]
     },
     {
-      "id": 56,
+      "id": 57,
       "date": "2026-10-08",
       "entry_time": "2026-10-08 10:20 ET",
       "exit_time": "2026-10-08 12:15 ET",
@@ -57280,7 +58105,7 @@
       ]
     },
     {
-      "id": 57,
+      "id": 58,
       "date": "2026-10-09",
       "entry_time": "2026-10-09 09:30 ET",
       "exit_time": "2026-10-09 09:40 ET",
@@ -58093,7 +58918,7 @@
       ]
     },
     {
-      "id": 58,
+      "id": 59,
       "date": "2026-10-09",
       "entry_time": "2026-10-09 09:30 ET",
       "exit_time": "2026-10-09 09:40 ET",
@@ -58906,7 +59731,7 @@
       ]
     },
     {
-      "id": 59,
+      "id": 60,
       "date": "2026-10-09",
       "entry_time": "2026-10-09 09:40 ET",
       "exit_time": "2026-10-09 09:45 ET",
@@ -59719,7 +60544,7 @@
       ]
     },
     {
-      "id": 60,
+      "id": 61,
       "date": "2026-10-13",
       "entry_time": "2026-10-13 09:40 ET",
       "exit_time": "2026-10-13 15:10 ET",
@@ -60532,7 +61357,7 @@
       ]
     },
     {
-      "id": 61,
+      "id": 62,
       "date": "2026-10-13",
       "entry_time": "2026-10-13 09:40 ET",
       "exit_time": "2026-10-13 09:45 ET",
@@ -61345,7 +62170,7 @@
       ]
     },
     {
-      "id": 62,
+      "id": 63,
       "date": "2026-10-15",
       "entry_time": "2026-10-15 10:05 ET",
       "exit_time": "2026-10-15 16:00 ET",
@@ -62158,7 +62983,7 @@
       ]
     },
     {
-      "id": 63,
+      "id": 64,
       "date": "2026-10-19",
       "entry_time": "2026-10-19 10:15 ET",
       "exit_time": "2026-10-19 15:55 ET",
@@ -62971,7 +63796,7 @@
       ]
     },
     {
-      "id": 64,
+      "id": 65,
       "date": "2026-10-19",
       "entry_time": "2026-10-19 10:35 ET",
       "exit_time": "2026-10-19 12:55 ET",
@@ -63784,7 +64609,7 @@
       ]
     },
     {
-      "id": 65,
+      "id": 66,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:50 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -64597,7 +65422,7 @@
       ]
     },
     {
-      "id": 66,
+      "id": 67,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:50 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -65410,7 +66235,7 @@
       ]
     },
     {
-      "id": 67,
+      "id": 68,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:50 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -66223,7 +67048,7 @@
       ]
     },
     {
-      "id": 68,
+      "id": 69,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:45 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -67036,7 +67861,7 @@
       ]
     },
     {
-      "id": 69,
+      "id": 70,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:45 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -67849,7 +68674,7 @@
       ]
     },
     {
-      "id": 70,
+      "id": 71,
       "date": "2026-10-21",
       "entry_time": "2026-10-21 10:00 ET",
       "exit_time": "2026-10-21 10:05 ET",
@@ -68662,7 +69487,7 @@
       ]
     },
     {
-      "id": 71,
+      "id": 72,
       "date": "2026-10-21",
       "entry_time": "2026-10-21 10:05 ET",
       "exit_time": "2026-10-21 11:10 ET",
@@ -69475,7 +70300,7 @@
       ]
     },
     {
-      "id": 72,
+      "id": 73,
       "date": "2026-10-21",
       "entry_time": "2026-10-21 10:10 ET",
       "exit_time": "2026-10-21 10:20 ET",
@@ -70288,7 +71113,7 @@
       ]
     },
     {
-      "id": 73,
+      "id": 74,
       "date": "2026-10-22",
       "entry_time": "2026-10-22 09:30 ET",
       "exit_time": "2026-10-22 09:55 ET",
@@ -71101,7 +71926,7 @@
       ]
     },
     {
-      "id": 74,
+      "id": 75,
       "date": "2026-10-22",
       "entry_time": "2026-10-22 09:50 ET",
       "exit_time": "2026-10-22 16:00 ET",
@@ -71914,7 +72739,7 @@
       ]
     },
     {
-      "id": 75,
+      "id": 76,
       "date": "2026-10-22",
       "entry_time": "2026-10-22 09:50 ET",
       "exit_time": "2026-10-22 16:00 ET",
@@ -72727,7 +73552,7 @@
       ]
     },
     {
-      "id": 76,
+      "id": 77,
       "date": "2026-10-28",
       "entry_time": "2026-10-28 09:45 ET",
       "exit_time": "2026-10-28 09:50 ET",
@@ -73540,7 +74365,7 @@
       ]
     },
     {
-      "id": 77,
+      "id": 78,
       "date": "2026-10-28",
       "entry_time": "2026-10-28 09:45 ET",
       "exit_time": "2026-10-28 12:50 ET",
@@ -74353,7 +75178,7 @@
       ]
     },
     {
-      "id": 78,
+      "id": 79,
       "date": "2026-10-29",
       "entry_time": "2026-10-29 09:40 ET",
       "exit_time": "2026-10-29 16:00 ET",
@@ -75166,7 +75991,7 @@
       ]
     },
     {
-      "id": 79,
+      "id": 80,
       "date": "2026-10-29",
       "entry_time": "2026-10-29 10:00 ET",
       "exit_time": "2026-10-29 13:45 ET",
@@ -75979,7 +76804,7 @@
       ]
     },
     {
-      "id": 80,
+      "id": 81,
       "date": "2026-10-29",
       "entry_time": "2026-10-29 10:00 ET",
       "exit_time": "2026-10-29 13:45 ET",
@@ -76792,7 +77617,7 @@
       ]
     },
     {
-      "id": 81,
+      "id": 82,
       "date": "2026-11-12",
       "entry_time": "2026-11-12 09:30 ET",
       "exit_time": "2026-11-12 11:05 ET",
@@ -77605,7 +78430,7 @@
       ]
     },
     {
-      "id": 82,
+      "id": 83,
       "date": "2026-11-12",
       "entry_time": "2026-11-12 10:05 ET",
       "exit_time": "2026-11-12 16:00 ET",
@@ -78418,7 +79243,7 @@
       ]
     },
     {
-      "id": 83,
+      "id": 84,
       "date": "2026-11-13",
       "entry_time": "2026-11-13 09:35 ET",
       "exit_time": "2026-11-13 16:00 ET",
@@ -79231,7 +80056,7 @@
       ]
     },
     {
-      "id": 84,
+      "id": 85,
       "date": "2026-11-13",
       "entry_time": "2026-11-13 09:30 ET",
       "exit_time": "2026-11-13 10:00 ET",
@@ -80044,7 +80869,7 @@
       ]
     },
     {
-      "id": 85,
+      "id": 86,
       "date": "2026-11-13",
       "entry_time": "2026-11-13 09:30 ET",
       "exit_time": "2026-11-13 10:10 ET",
@@ -80857,7 +81682,7 @@
       ]
     },
     {
-      "id": 86,
+      "id": 87,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:30 ET",
       "exit_time": "2026-11-17 09:35 ET",
@@ -81670,7 +82495,7 @@
       ]
     },
     {
-      "id": 87,
+      "id": 88,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:30 ET",
       "exit_time": "2026-11-17 09:55 ET",
@@ -82483,7 +83308,7 @@
       ]
     },
     {
-      "id": 88,
+      "id": 89,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:40 ET",
       "exit_time": "2026-11-17 09:50 ET",
@@ -83296,7 +84121,7 @@
       ]
     },
     {
-      "id": 89,
+      "id": 90,
       "date": "2026-11-19",
       "entry_time": "2026-11-19 09:30 ET",
       "exit_time": "2026-11-19 09:35 ET",
@@ -84109,7 +84934,7 @@
       ]
     },
     {
-      "id": 90,
+      "id": 91,
       "date": "2026-11-20",
       "entry_time": "2026-11-20 09:35 ET",
       "exit_time": "2026-11-20 09:40 ET",
@@ -84922,7 +85747,7 @@
       ]
     },
     {
-      "id": 91,
+      "id": 92,
       "date": "2026-11-20",
       "entry_time": "2026-11-20 10:15 ET",
       "exit_time": "2026-11-20 14:30 ET",
@@ -85735,7 +86560,7 @@
       ]
     },
     {
-      "id": 92,
+      "id": 93,
       "date": "2026-11-20",
       "entry_time": "2026-11-20 09:55 ET",
       "exit_time": "2026-11-20 10:00 ET",
@@ -86548,7 +87373,7 @@
       ]
     },
     {
-      "id": 93,
+      "id": 94,
       "date": "2026-11-27",
       "entry_time": "2026-11-27 09:45 ET",
       "exit_time": "2026-11-27 09:50 ET",
@@ -86947,7 +87772,7 @@
       ]
     },
     {
-      "id": 94,
+      "id": 95,
       "date": "2026-11-27",
       "entry_time": "2026-11-27 10:25 ET",
       "exit_time": "2026-11-27 12:55 ET",
@@ -87346,7 +88171,7 @@
       ]
     },
     {
-      "id": 95,
+      "id": 96,
       "date": "2026-09-24",
       "entry_time": "2026-09-24 10:25 ET",
       "exit_time": "2026-09-24 10:35 ET",
@@ -88159,7 +88984,7 @@
       ]
     },
     {
-      "id": 96,
+      "id": 97,
       "date": "2026-09-24",
       "entry_time": "2026-09-24 10:35 ET",
       "exit_time": "2026-09-24 12:40 ET",
@@ -88972,7 +89797,7 @@
       ]
     },
     {
-      "id": 97,
+      "id": 98,
       "date": "2026-09-25",
       "entry_time": "2026-09-25 09:50 ET",
       "exit_time": "2026-09-25 09:55 ET",
@@ -89785,7 +90610,7 @@
       ]
     },
     {
-      "id": 98,
+      "id": 99,
       "date": "2026-09-25",
       "entry_time": "2026-09-25 09:50 ET",
       "exit_time": "2026-09-25 09:55 ET",
@@ -90598,7 +91423,7 @@
       ]
     },
     {
-      "id": 99,
+      "id": 100,
       "date": "2026-09-28",
       "entry_time": "2026-09-28 09:35 ET",
       "exit_time": "2026-09-28 12:25 ET",
@@ -91411,7 +92236,7 @@
       ]
     },
     {
-      "id": 100,
+      "id": 101,
       "date": "2026-09-28",
       "entry_time": "2026-09-28 09:30 ET",
       "exit_time": "2026-09-28 09:35 ET",
@@ -92224,7 +93049,7 @@
       ]
     },
     {
-      "id": 101,
+      "id": 102,
       "date": "2026-09-28",
       "entry_time": "2026-09-28 09:30 ET",
       "exit_time": "2026-09-28 12:25 ET",
@@ -93037,7 +93862,7 @@
       ]
     },
     {
-      "id": 102,
+      "id": 103,
       "date": "2026-10-08",
       "entry_time": "2026-10-08 10:15 ET",
       "exit_time": "2026-10-08 10:25 ET",
@@ -93850,7 +94675,7 @@
       ]
     },
     {
-      "id": 103,
+      "id": 104,
       "date": "2026-10-08",
       "entry_time": "2026-10-08 10:15 ET",
       "exit_time": "2026-10-08 10:25 ET",
@@ -94663,7 +95488,7 @@
       ]
     },
     {
-      "id": 104,
+      "id": 105,
       "date": "2026-10-08",
       "entry_time": "2026-10-08 10:20 ET",
       "exit_time": "2026-10-08 10:25 ET",
@@ -95476,7 +96301,7 @@
       ]
     },
     {
-      "id": 105,
+      "id": 106,
       "date": "2026-10-13",
       "entry_time": "2026-10-13 09:35 ET",
       "exit_time": "2026-10-13 16:00 ET",
@@ -96289,7 +97114,7 @@
       ]
     },
     {
-      "id": 106,
+      "id": 107,
       "date": "2026-10-13",
       "entry_time": "2026-10-13 09:35 ET",
       "exit_time": "2026-10-13 16:00 ET",
@@ -97102,7 +97927,7 @@
       ]
     },
     {
-      "id": 107,
+      "id": 108,
       "date": "2026-10-13",
       "entry_time": "2026-10-13 10:50 ET",
       "exit_time": "2026-10-13 11:10 ET",
@@ -97915,7 +98740,7 @@
       ]
     },
     {
-      "id": 108,
+      "id": 109,
       "date": "2026-10-15",
       "entry_time": "2026-10-15 09:40 ET",
       "exit_time": "2026-10-15 09:50 ET",
@@ -98728,7 +99553,7 @@
       ]
     },
     {
-      "id": 109,
+      "id": 110,
       "date": "2026-10-15",
       "entry_time": "2026-10-15 09:40 ET",
       "exit_time": "2026-10-15 09:50 ET",
@@ -99541,7 +100366,7 @@
       ]
     },
     {
-      "id": 110,
+      "id": 111,
       "date": "2026-10-19",
       "entry_time": "2026-10-19 10:10 ET",
       "exit_time": "2026-10-19 16:00 ET",
@@ -100354,7 +101179,7 @@
       ]
     },
     {
-      "id": 111,
+      "id": 112,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 10:00 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -101167,7 +101992,7 @@
       ]
     },
     {
-      "id": 112,
+      "id": 113,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 10:00 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -101980,7 +102805,7 @@
       ]
     },
     {
-      "id": 113,
+      "id": 114,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 10:00 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -102793,7 +103618,7 @@
       ]
     },
     {
-      "id": 114,
+      "id": 115,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:55 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -103606,7 +104431,7 @@
       ]
     },
     {
-      "id": 115,
+      "id": 116,
       "date": "2026-10-21",
       "entry_time": "2026-10-21 09:40 ET",
       "exit_time": "2026-10-21 09:45 ET",
@@ -104419,7 +105244,7 @@
       ]
     },
     {
-      "id": 116,
+      "id": 117,
       "date": "2026-10-21",
       "entry_time": "2026-10-21 09:40 ET",
       "exit_time": "2026-10-21 09:45 ET",
@@ -105232,7 +106057,7 @@
       ]
     },
     {
-      "id": 117,
+      "id": 118,
       "date": "2026-10-21",
       "entry_time": "2026-10-21 10:10 ET",
       "exit_time": "2026-10-21 16:00 ET",
@@ -106045,7 +106870,7 @@
       ]
     },
     {
-      "id": 118,
+      "id": 119,
       "date": "2026-10-22",
       "entry_time": "2026-10-22 09:30 ET",
       "exit_time": "2026-10-22 16:00 ET",
@@ -106858,7 +107683,7 @@
       ]
     },
     {
-      "id": 119,
+      "id": 120,
       "date": "2026-10-22",
       "entry_time": "2026-10-22 10:10 ET",
       "exit_time": "2026-10-22 16:00 ET",
@@ -107671,7 +108496,7 @@
       ]
     },
     {
-      "id": 120,
+      "id": 121,
       "date": "2026-10-22",
       "entry_time": "2026-10-22 09:55 ET",
       "exit_time": "2026-10-22 10:00 ET",
@@ -108484,7 +109309,7 @@
       ]
     },
     {
-      "id": 121,
+      "id": 122,
       "date": "2026-10-23",
       "entry_time": "2026-10-23 09:45 ET",
       "exit_time": "2026-10-23 15:25 ET",
@@ -109297,7 +110122,7 @@
       ]
     },
     {
-      "id": 122,
+      "id": 123,
       "date": "2026-10-23",
       "entry_time": "2026-10-23 09:55 ET",
       "exit_time": "2026-10-23 10:00 ET",
@@ -110110,7 +110935,7 @@
       ]
     },
     {
-      "id": 123,
+      "id": 124,
       "date": "2026-10-29",
       "entry_time": "2026-10-29 09:35 ET",
       "exit_time": "2026-10-29 13:50 ET",
@@ -110923,7 +111748,7 @@
       ]
     },
     {
-      "id": 124,
+      "id": 125,
       "date": "2026-10-29",
       "entry_time": "2026-10-29 09:40 ET",
       "exit_time": "2026-10-29 09:45 ET",
@@ -111736,7 +112561,7 @@
       ]
     },
     {
-      "id": 125,
+      "id": 126,
       "date": "2026-10-29",
       "entry_time": "2026-10-29 10:00 ET",
       "exit_time": "2026-10-29 14:30 ET",
@@ -112549,7 +113374,7 @@
       ]
     },
     {
-      "id": 126,
+      "id": 127,
       "date": "2026-11-02",
       "entry_time": "2026-11-02 10:20 ET",
       "exit_time": "2026-11-02 10:25 ET",
@@ -113362,7 +114187,7 @@
       ]
     },
     {
-      "id": 127,
+      "id": 128,
       "date": "2026-11-02",
       "entry_time": "2026-11-02 10:25 ET",
       "exit_time": "2026-11-02 10:30 ET",
@@ -114175,7 +115000,7 @@
       ]
     },
     {
-      "id": 128,
+      "id": 129,
       "date": "2026-11-10",
       "entry_time": "2026-11-10 09:55 ET",
       "exit_time": "2026-11-10 16:00 ET",
@@ -114988,7 +115813,7 @@
       ]
     },
     {
-      "id": 129,
+      "id": 130,
       "date": "2026-11-11",
       "entry_time": "2026-11-11 09:45 ET",
       "exit_time": "2026-11-11 09:50 ET",
@@ -115801,7 +116626,7 @@
       ]
     },
     {
-      "id": 130,
+      "id": 131,
       "date": "2026-11-11",
       "entry_time": "2026-11-11 09:45 ET",
       "exit_time": "2026-11-11 16:00 ET",
@@ -116614,7 +117439,7 @@
       ]
     },
     {
-      "id": 131,
+      "id": 132,
       "date": "2026-11-11",
       "entry_time": "2026-11-11 10:25 ET",
       "exit_time": "2026-11-11 16:00 ET",
@@ -117427,7 +118252,7 @@
       ]
     },
     {
-      "id": 132,
+      "id": 133,
       "date": "2026-11-12",
       "entry_time": "2026-11-12 09:35 ET",
       "exit_time": "2026-11-12 16:00 ET",
@@ -118240,7 +119065,7 @@
       ]
     },
     {
-      "id": 133,
+      "id": 134,
       "date": "2026-11-12",
       "entry_time": "2026-11-12 09:35 ET",
       "exit_time": "2026-11-12 16:00 ET",
@@ -119053,7 +119878,7 @@
       ]
     },
     {
-      "id": 134,
+      "id": 135,
       "date": "2026-11-12",
       "entry_time": "2026-11-12 09:35 ET",
       "exit_time": "2026-11-12 16:00 ET",
@@ -119866,7 +120691,7 @@
       ]
     },
     {
-      "id": 135,
+      "id": 136,
       "date": "2026-11-12",
       "entry_time": "2026-11-12 09:30 ET",
       "exit_time": "2026-11-12 16:00 ET",
@@ -120679,7 +121504,7 @@
       ]
     },
     {
-      "id": 136,
+      "id": 137,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:30 ET",
       "exit_time": "2026-11-17 09:35 ET",
@@ -121492,7 +122317,7 @@
       ]
     },
     {
-      "id": 137,
+      "id": 138,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:30 ET",
       "exit_time": "2026-11-17 16:00 ET",
@@ -122305,7 +123130,7 @@
       ]
     },
     {
-      "id": 138,
+      "id": 139,
       "date": "2026-11-20",
       "entry_time": "2026-11-20 10:15 ET",
       "exit_time": "2026-11-20 16:00 ET",
@@ -123118,7 +123943,7 @@
       ]
     },
     {
-      "id": 139,
+      "id": 140,
       "date": "2026-11-27",
       "entry_time": "2026-11-27 09:35 ET",
       "exit_time": "2026-11-27 12:55 ET",
@@ -123517,7 +124342,7 @@
       ]
     },
     {
-      "id": 140,
+      "id": 141,
       "date": "2026-11-27",
       "entry_time": "2026-11-27 09:45 ET",
       "exit_time": "2026-11-27 10:35 ET",
@@ -123916,7 +124741,820 @@
       ]
     },
     {
-      "id": 141,
+      "id": 142,
+      "date": "2026-11-30",
+      "entry_time": "2026-11-30 10:50 ET",
+      "exit_time": "2026-11-30 10:55 ET",
+      "symbol": "MNQ=F",
+      "direction": "SHORT",
+      "entry": 27067.0,
+      "exit": 27067.0,
+      "sl": 27079.2,
+      "tp": 27018.2,
+      "risk_pts": 12.2,
+      "outcome": "BE",
+      "pnl_r": 0.0,
+      "reason": "1H FVG Tap (bearish)",
+      "trigger": "1H FVG",
+      "confirmation": "FVG",
+      "cumulative_r": 50.6,
+      "bars": [
+        {
+          "time": 1796047200,
+          "time_str": "09:00",
+          "full_time": "2026-11-30 09:00 ET",
+          "open": 26913.5,
+          "high": 26927.75,
+          "low": 26885.5,
+          "close": 26919.25
+        },
+        {
+          "time": 1796047500,
+          "time_str": "09:05",
+          "full_time": "2026-11-30 09:05 ET",
+          "open": 26920.5,
+          "high": 26924.5,
+          "low": 26900.0,
+          "close": 26916.0
+        },
+        {
+          "time": 1796047800,
+          "time_str": "09:10",
+          "full_time": "2026-11-30 09:10 ET",
+          "open": 26917.0,
+          "high": 26938.5,
+          "low": 26908.0,
+          "close": 26919.0
+        },
+        {
+          "time": 1796048100,
+          "time_str": "09:15",
+          "full_time": "2026-11-30 09:15 ET",
+          "open": 26919.0,
+          "high": 26942.75,
+          "low": 26910.0,
+          "close": 26942.0
+        },
+        {
+          "time": 1796048400,
+          "time_str": "09:20",
+          "full_time": "2026-11-30 09:20 ET",
+          "open": 26941.75,
+          "high": 26960.75,
+          "low": 26932.0,
+          "close": 26956.25
+        },
+        {
+          "time": 1796048700,
+          "time_str": "09:25",
+          "full_time": "2026-11-30 09:25 ET",
+          "open": 26956.5,
+          "high": 27015.0,
+          "low": 26935.25,
+          "close": 26997.75
+        },
+        {
+          "time": 1796049000,
+          "time_str": "09:30",
+          "full_time": "2026-11-30 09:30 ET",
+          "open": 26997.0,
+          "high": 27064.75,
+          "low": 26928.5,
+          "close": 27027.0
+        },
+        {
+          "time": 1796049300,
+          "time_str": "09:35",
+          "full_time": "2026-11-30 09:35 ET",
+          "open": 27028.5,
+          "high": 27101.0,
+          "low": 26985.5,
+          "close": 27006.75
+        },
+        {
+          "time": 1796049600,
+          "time_str": "09:40",
+          "full_time": "2026-11-30 09:40 ET",
+          "open": 27007.25,
+          "high": 27051.5,
+          "low": 26961.5,
+          "close": 27022.0
+        },
+        {
+          "time": 1796049900,
+          "time_str": "09:45",
+          "full_time": "2026-11-30 09:45 ET",
+          "open": 27021.75,
+          "high": 27085.75,
+          "low": 26999.25,
+          "close": 27041.75
+        },
+        {
+          "time": 1796050200,
+          "time_str": "09:50",
+          "full_time": "2026-11-30 09:50 ET",
+          "open": 27043.75,
+          "high": 27081.25,
+          "low": 26970.0,
+          "close": 27035.5
+        },
+        {
+          "time": 1796050500,
+          "time_str": "09:55",
+          "full_time": "2026-11-30 09:55 ET",
+          "open": 27035.25,
+          "high": 27045.0,
+          "low": 26953.25,
+          "close": 26956.5
+        },
+        {
+          "time": 1796050800,
+          "time_str": "10:00",
+          "full_time": "2026-11-30 10:00 ET",
+          "open": 26957.25,
+          "high": 27042.5,
+          "low": 26932.75,
+          "close": 26969.75
+        },
+        {
+          "time": 1796051100,
+          "time_str": "10:05",
+          "full_time": "2026-11-30 10:05 ET",
+          "open": 26969.75,
+          "high": 27024.0,
+          "low": 26945.0,
+          "close": 26948.25
+        },
+        {
+          "time": 1796051400,
+          "time_str": "10:10",
+          "full_time": "2026-11-30 10:10 ET",
+          "open": 26948.0,
+          "high": 26977.0,
+          "low": 26918.0,
+          "close": 26924.0
+        },
+        {
+          "time": 1796051700,
+          "time_str": "10:15",
+          "full_time": "2026-11-30 10:15 ET",
+          "open": 26923.5,
+          "high": 27008.75,
+          "low": 26901.5,
+          "close": 26982.0
+        },
+        {
+          "time": 1796052000,
+          "time_str": "10:20",
+          "full_time": "2026-11-30 10:20 ET",
+          "open": 26983.5,
+          "high": 27028.0,
+          "low": 26965.5,
+          "close": 26987.75
+        },
+        {
+          "time": 1796052300,
+          "time_str": "10:25",
+          "full_time": "2026-11-30 10:25 ET",
+          "open": 26987.25,
+          "high": 26993.75,
+          "low": 26941.0,
+          "close": 26973.5
+        },
+        {
+          "time": 1796052600,
+          "time_str": "10:30",
+          "full_time": "2026-11-30 10:30 ET",
+          "open": 26973.75,
+          "high": 26981.25,
+          "low": 26892.25,
+          "close": 26942.0
+        },
+        {
+          "time": 1796052900,
+          "time_str": "10:35",
+          "full_time": "2026-11-30 10:35 ET",
+          "open": 26942.25,
+          "high": 27052.0,
+          "low": 26920.75,
+          "close": 27020.75
+        },
+        {
+          "time": 1796053200,
+          "time_str": "10:40",
+          "full_time": "2026-11-30 10:40 ET",
+          "open": 27019.5,
+          "high": 27039.25,
+          "low": 26984.75,
+          "close": 27018.0
+        },
+        {
+          "time": 1796053500,
+          "time_str": "10:45",
+          "full_time": "2026-11-30 10:45 ET",
+          "open": 27017.75,
+          "high": 27054.0,
+          "low": 26995.5,
+          "close": 27046.5
+        },
+        {
+          "time": 1796053800,
+          "time_str": "10:50",
+          "full_time": "2026-11-30 10:50 ET",
+          "open": 27044.75,
+          "high": 27070.75,
+          "low": 27020.0,
+          "close": 27067.0
+        },
+        {
+          "time": 1796054100,
+          "time_str": "10:55",
+          "full_time": "2026-11-30 10:55 ET",
+          "open": 27070.25,
+          "high": 27091.0,
+          "low": 27033.75,
+          "close": 27034.25
+        },
+        {
+          "time": 1796054400,
+          "time_str": "11:00",
+          "full_time": "2026-11-30 11:00 ET",
+          "open": 27034.0,
+          "high": 27044.25,
+          "low": 26970.75,
+          "close": 27016.75
+        },
+        {
+          "time": 1796054700,
+          "time_str": "11:05",
+          "full_time": "2026-11-30 11:05 ET",
+          "open": 27017.0,
+          "high": 27047.75,
+          "low": 26985.5,
+          "close": 27024.75
+        },
+        {
+          "time": 1796055000,
+          "time_str": "11:10",
+          "full_time": "2026-11-30 11:10 ET",
+          "open": 27024.75,
+          "high": 27093.5,
+          "low": 27011.0,
+          "close": 27089.75
+        },
+        {
+          "time": 1796055300,
+          "time_str": "11:15",
+          "full_time": "2026-11-30 11:15 ET",
+          "open": 27089.25,
+          "high": 27141.5,
+          "low": 27058.75,
+          "close": 27114.0
+        },
+        {
+          "time": 1796055600,
+          "time_str": "11:20",
+          "full_time": "2026-11-30 11:20 ET",
+          "open": 27114.75,
+          "high": 27131.0,
+          "low": 27069.0,
+          "close": 27072.5
+        },
+        {
+          "time": 1796055900,
+          "time_str": "11:25",
+          "full_time": "2026-11-30 11:25 ET",
+          "open": 27073.0,
+          "high": 27086.25,
+          "low": 27001.75,
+          "close": 27011.25
+        },
+        {
+          "time": 1796056200,
+          "time_str": "11:30",
+          "full_time": "2026-11-30 11:30 ET",
+          "open": 27010.75,
+          "high": 27036.0,
+          "low": 27005.25,
+          "close": 27017.5
+        },
+        {
+          "time": 1796056500,
+          "time_str": "11:35",
+          "full_time": "2026-11-30 11:35 ET",
+          "open": 27017.5,
+          "high": 27044.0,
+          "low": 26978.0,
+          "close": 26996.5
+        },
+        {
+          "time": 1796056800,
+          "time_str": "11:40",
+          "full_time": "2026-11-30 11:40 ET",
+          "open": 26993.75,
+          "high": 27021.25,
+          "low": 26964.75,
+          "close": 26982.5
+        },
+        {
+          "time": 1796057100,
+          "time_str": "11:45",
+          "full_time": "2026-11-30 11:45 ET",
+          "open": 26981.5,
+          "high": 27019.75,
+          "low": 26973.0,
+          "close": 26991.25
+        },
+        {
+          "time": 1796057400,
+          "time_str": "11:50",
+          "full_time": "2026-11-30 11:50 ET",
+          "open": 26992.75,
+          "high": 27037.5,
+          "low": 26977.25,
+          "close": 27034.0
+        },
+        {
+          "time": 1796057700,
+          "time_str": "11:55",
+          "full_time": "2026-11-30 11:55 ET",
+          "open": 27034.0,
+          "high": 27086.0,
+          "low": 27030.25,
+          "close": 27056.75
+        },
+        {
+          "time": 1796058000,
+          "time_str": "12:00",
+          "full_time": "2026-11-30 12:00 ET",
+          "open": 27056.75,
+          "high": 27071.25,
+          "low": 27032.5,
+          "close": 27058.25
+        },
+        {
+          "time": 1796058300,
+          "time_str": "12:05",
+          "full_time": "2026-11-30 12:05 ET",
+          "open": 27058.75,
+          "high": 27093.75,
+          "low": 27058.5,
+          "close": 27091.25
+        },
+        {
+          "time": 1796058600,
+          "time_str": "12:10",
+          "full_time": "2026-11-30 12:10 ET",
+          "open": 27091.25,
+          "high": 27139.0,
+          "low": 27081.0,
+          "close": 27129.0
+        },
+        {
+          "time": 1796058900,
+          "time_str": "12:15",
+          "full_time": "2026-11-30 12:15 ET",
+          "open": 27129.5,
+          "high": 27146.0,
+          "low": 27111.5,
+          "close": 27123.0
+        },
+        {
+          "time": 1796059200,
+          "time_str": "12:20",
+          "full_time": "2026-11-30 12:20 ET",
+          "open": 27122.25,
+          "high": 27139.25,
+          "low": 27093.25,
+          "close": 27137.25
+        },
+        {
+          "time": 1796059500,
+          "time_str": "12:25",
+          "full_time": "2026-11-30 12:25 ET",
+          "open": 27138.0,
+          "high": 27149.5,
+          "low": 27098.5,
+          "close": 27109.0
+        },
+        {
+          "time": 1796059800,
+          "time_str": "12:30",
+          "full_time": "2026-11-30 12:30 ET",
+          "open": 27109.75,
+          "high": 27111.0,
+          "low": 27079.75,
+          "close": 27091.25
+        },
+        {
+          "time": 1796060100,
+          "time_str": "12:35",
+          "full_time": "2026-11-30 12:35 ET",
+          "open": 27089.5,
+          "high": 27119.75,
+          "low": 27074.25,
+          "close": 27111.25
+        },
+        {
+          "time": 1796060400,
+          "time_str": "12:40",
+          "full_time": "2026-11-30 12:40 ET",
+          "open": 27111.25,
+          "high": 27125.0,
+          "low": 27103.5,
+          "close": 27120.75
+        },
+        {
+          "time": 1796060700,
+          "time_str": "12:45",
+          "full_time": "2026-11-30 12:45 ET",
+          "open": 27121.0,
+          "high": 27127.0,
+          "low": 27084.0,
+          "close": 27103.5
+        },
+        {
+          "time": 1796061000,
+          "time_str": "12:50",
+          "full_time": "2026-11-30 12:50 ET",
+          "open": 27105.5,
+          "high": 27193.5,
+          "low": 27102.5,
+          "close": 27189.0
+        },
+        {
+          "time": 1796061300,
+          "time_str": "12:55",
+          "full_time": "2026-11-30 12:55 ET",
+          "open": 27188.5,
+          "high": 27226.75,
+          "low": 27171.5,
+          "close": 27199.25
+        },
+        {
+          "time": 1796061600,
+          "time_str": "13:00",
+          "full_time": "2026-11-30 13:00 ET",
+          "open": 27197.75,
+          "high": 27209.75,
+          "low": 27164.25,
+          "close": 27176.5
+        },
+        {
+          "time": 1796061900,
+          "time_str": "13:05",
+          "full_time": "2026-11-30 13:05 ET",
+          "open": 27176.25,
+          "high": 27209.25,
+          "low": 27155.75,
+          "close": 27198.0
+        },
+        {
+          "time": 1796062200,
+          "time_str": "13:10",
+          "full_time": "2026-11-30 13:10 ET",
+          "open": 27198.0,
+          "high": 27198.75,
+          "low": 27148.0,
+          "close": 27157.75
+        },
+        {
+          "time": 1796062500,
+          "time_str": "13:15",
+          "full_time": "2026-11-30 13:15 ET",
+          "open": 27158.5,
+          "high": 27238.0,
+          "low": 27144.5,
+          "close": 27225.25
+        },
+        {
+          "time": 1796062800,
+          "time_str": "13:20",
+          "full_time": "2026-11-30 13:20 ET",
+          "open": 27225.5,
+          "high": 27232.25,
+          "low": 27180.0,
+          "close": 27197.75
+        },
+        {
+          "time": 1796063100,
+          "time_str": "13:25",
+          "full_time": "2026-11-30 13:25 ET",
+          "open": 27197.5,
+          "high": 27212.0,
+          "low": 27166.0,
+          "close": 27174.25
+        },
+        {
+          "time": 1796063400,
+          "time_str": "13:30",
+          "full_time": "2026-11-30 13:30 ET",
+          "open": 27174.5,
+          "high": 27189.0,
+          "low": 27124.75,
+          "close": 27143.75
+        },
+        {
+          "time": 1796063700,
+          "time_str": "13:35",
+          "full_time": "2026-11-30 13:35 ET",
+          "open": 27143.75,
+          "high": 27159.5,
+          "low": 27108.25,
+          "close": 27141.0
+        },
+        {
+          "time": 1796064000,
+          "time_str": "13:40",
+          "full_time": "2026-11-30 13:40 ET",
+          "open": 27140.25,
+          "high": 27170.0,
+          "low": 27140.25,
+          "close": 27157.5
+        },
+        {
+          "time": 1796064300,
+          "time_str": "13:45",
+          "full_time": "2026-11-30 13:45 ET",
+          "open": 27158.5,
+          "high": 27159.5,
+          "low": 27130.0,
+          "close": 27136.5
+        },
+        {
+          "time": 1796064600,
+          "time_str": "13:50",
+          "full_time": "2026-11-30 13:50 ET",
+          "open": 27137.0,
+          "high": 27173.0,
+          "low": 27135.75,
+          "close": 27149.25
+        },
+        {
+          "time": 1796064900,
+          "time_str": "13:55",
+          "full_time": "2026-11-30 13:55 ET",
+          "open": 27150.5,
+          "high": 27156.75,
+          "low": 27101.0,
+          "close": 27103.25
+        },
+        {
+          "time": 1796065200,
+          "time_str": "14:00",
+          "full_time": "2026-11-30 14:00 ET",
+          "open": 27102.0,
+          "high": 27161.75,
+          "low": 27102.0,
+          "close": 27156.5
+        },
+        {
+          "time": 1796065500,
+          "time_str": "14:05",
+          "full_time": "2026-11-30 14:05 ET",
+          "open": 27157.25,
+          "high": 27163.75,
+          "low": 27135.25,
+          "close": 27145.75
+        },
+        {
+          "time": 1796065800,
+          "time_str": "14:10",
+          "full_time": "2026-11-30 14:10 ET",
+          "open": 27145.75,
+          "high": 27161.0,
+          "low": 27142.0,
+          "close": 27142.75
+        },
+        {
+          "time": 1796066100,
+          "time_str": "14:15",
+          "full_time": "2026-11-30 14:15 ET",
+          "open": 27144.0,
+          "high": 27164.0,
+          "low": 27128.0,
+          "close": 27134.75
+        },
+        {
+          "time": 1796066400,
+          "time_str": "14:20",
+          "full_time": "2026-11-30 14:20 ET",
+          "open": 27133.5,
+          "high": 27141.0,
+          "low": 27111.25,
+          "close": 27115.5
+        },
+        {
+          "time": 1796066700,
+          "time_str": "14:25",
+          "full_time": "2026-11-30 14:25 ET",
+          "open": 27116.5,
+          "high": 27138.25,
+          "low": 27110.5,
+          "close": 27138.25
+        },
+        {
+          "time": 1796067000,
+          "time_str": "14:30",
+          "full_time": "2026-11-30 14:30 ET",
+          "open": 27139.75,
+          "high": 27155.0,
+          "low": 27134.5,
+          "close": 27152.0
+        },
+        {
+          "time": 1796067300,
+          "time_str": "14:35",
+          "full_time": "2026-11-30 14:35 ET",
+          "open": 27152.5,
+          "high": 27159.25,
+          "low": 27116.75,
+          "close": 27131.5
+        },
+        {
+          "time": 1796067600,
+          "time_str": "14:40",
+          "full_time": "2026-11-30 14:40 ET",
+          "open": 27130.75,
+          "high": 27142.75,
+          "low": 27113.5,
+          "close": 27121.5
+        },
+        {
+          "time": 1796067900,
+          "time_str": "14:45",
+          "full_time": "2026-11-30 14:45 ET",
+          "open": 27118.75,
+          "high": 27127.0,
+          "low": 27088.5,
+          "close": 27110.5
+        },
+        {
+          "time": 1796068200,
+          "time_str": "14:50",
+          "full_time": "2026-11-30 14:50 ET",
+          "open": 27110.0,
+          "high": 27146.5,
+          "low": 27098.25,
+          "close": 27128.25
+        },
+        {
+          "time": 1796068500,
+          "time_str": "14:55",
+          "full_time": "2026-11-30 14:55 ET",
+          "open": 27127.0,
+          "high": 27143.0,
+          "low": 27096.75,
+          "close": 27110.25
+        },
+        {
+          "time": 1796068800,
+          "time_str": "15:00",
+          "full_time": "2026-11-30 15:00 ET",
+          "open": 27111.0,
+          "high": 27140.25,
+          "low": 27106.75,
+          "close": 27127.0
+        },
+        {
+          "time": 1796069100,
+          "time_str": "15:05",
+          "full_time": "2026-11-30 15:05 ET",
+          "open": 27127.0,
+          "high": 27128.25,
+          "low": 27077.25,
+          "close": 27084.0
+        },
+        {
+          "time": 1796069400,
+          "time_str": "15:10",
+          "full_time": "2026-11-30 15:10 ET",
+          "open": 27083.25,
+          "high": 27097.0,
+          "low": 27072.75,
+          "close": 27095.25
+        },
+        {
+          "time": 1796069700,
+          "time_str": "15:15",
+          "full_time": "2026-11-30 15:15 ET",
+          "open": 27095.5,
+          "high": 27111.75,
+          "low": 27085.5,
+          "close": 27096.5
+        },
+        {
+          "time": 1796070000,
+          "time_str": "15:20",
+          "full_time": "2026-11-30 15:20 ET",
+          "open": 27096.0,
+          "high": 27131.0,
+          "low": 27091.25,
+          "close": 27130.75
+        },
+        {
+          "time": 1796070300,
+          "time_str": "15:25",
+          "full_time": "2026-11-30 15:25 ET",
+          "open": 27130.0,
+          "high": 27135.0,
+          "low": 27096.75,
+          "close": 27101.25
+        },
+        {
+          "time": 1796070600,
+          "time_str": "15:30",
+          "full_time": "2026-11-30 15:30 ET",
+          "open": 27101.25,
+          "high": 27147.75,
+          "low": 27098.25,
+          "close": 27146.75
+        },
+        {
+          "time": 1796070900,
+          "time_str": "15:35",
+          "full_time": "2026-11-30 15:35 ET",
+          "open": 27147.5,
+          "high": 27165.0,
+          "low": 27133.0,
+          "close": 27139.75
+        },
+        {
+          "time": 1796071200,
+          "time_str": "15:40",
+          "full_time": "2026-11-30 15:40 ET",
+          "open": 27139.5,
+          "high": 27185.5,
+          "low": 27136.75,
+          "close": 27179.0
+        },
+        {
+          "time": 1796071500,
+          "time_str": "15:45",
+          "full_time": "2026-11-30 15:45 ET",
+          "open": 27179.25,
+          "high": 27183.25,
+          "low": 27127.25,
+          "close": 27128.5
+        },
+        {
+          "time": 1796071800,
+          "time_str": "15:50",
+          "full_time": "2026-11-30 15:50 ET",
+          "open": 27127.25,
+          "high": 27238.0,
+          "low": 27126.0,
+          "close": 27186.5
+        },
+        {
+          "time": 1796072100,
+          "time_str": "15:55",
+          "full_time": "2026-11-30 15:55 ET",
+          "open": 27185.25,
+          "high": 27186.5,
+          "low": 27076.0,
+          "close": 27084.5
+        },
+        {
+          "time": 1796072400,
+          "time_str": "16:00",
+          "full_time": "2026-11-30 16:00 ET",
+          "open": 27084.0,
+          "high": 27098.5,
+          "low": 27022.5,
+          "close": 27064.75
+        },
+        {
+          "time": 1796072700,
+          "time_str": "16:05",
+          "full_time": "2026-11-30 16:05 ET",
+          "open": 27065.5,
+          "high": 27090.0,
+          "low": 27047.25,
+          "close": 27067.75
+        },
+        {
+          "time": 1796073000,
+          "time_str": "16:10",
+          "full_time": "2026-11-30 16:10 ET",
+          "open": 27067.5,
+          "high": 27089.75,
+          "low": 27052.25,
+          "close": 27053.5
+        },
+        {
+          "time": 1796073300,
+          "time_str": "16:15",
+          "full_time": "2026-11-30 16:15 ET",
+          "open": 27053.25,
+          "high": 27096.25,
+          "low": 27048.25,
+          "close": 27090.25
+        }
+      ]
+    },
+    {
+      "id": 143,
       "date": "2026-09-22",
       "entry_time": "2026-09-22 09:55 ET",
       "exit_time": "2026-09-22 16:00 ET",
@@ -124729,7 +126367,7 @@
       ]
     },
     {
-      "id": 142,
+      "id": 144,
       "date": "2026-09-22",
       "entry_time": "2026-09-22 09:55 ET",
       "exit_time": "2026-09-22 10:10 ET",
@@ -125542,7 +127180,7 @@
       ]
     },
     {
-      "id": 143,
+      "id": 145,
       "date": "2026-09-22",
       "entry_time": "2026-09-22 09:55 ET",
       "exit_time": "2026-09-22 10:10 ET",
@@ -126355,7 +127993,7 @@
       ]
     },
     {
-      "id": 144,
+      "id": 146,
       "date": "2026-09-25",
       "entry_time": "2026-09-25 10:00 ET",
       "exit_time": "2026-09-25 10:05 ET",
@@ -127168,7 +128806,7 @@
       ]
     },
     {
-      "id": 145,
+      "id": 147,
       "date": "2026-09-25",
       "entry_time": "2026-09-25 10:05 ET",
       "exit_time": "2026-09-25 10:15 ET",
@@ -127981,7 +129619,7 @@
       ]
     },
     {
-      "id": 146,
+      "id": 148,
       "date": "2026-09-25",
       "entry_time": "2026-09-25 10:15 ET",
       "exit_time": "2026-09-25 16:00 ET",
@@ -128794,7 +130432,7 @@
       ]
     },
     {
-      "id": 147,
+      "id": 149,
       "date": "2026-09-29",
       "entry_time": "2026-09-29 09:35 ET",
       "exit_time": "2026-09-29 16:00 ET",
@@ -129607,7 +131245,7 @@
       ]
     },
     {
-      "id": 148,
+      "id": 150,
       "date": "2026-09-29",
       "entry_time": "2026-09-29 09:35 ET",
       "exit_time": "2026-09-29 16:00 ET",
@@ -130420,7 +132058,7 @@
       ]
     },
     {
-      "id": 149,
+      "id": 151,
       "date": "2026-09-29",
       "entry_time": "2026-09-29 09:30 ET",
       "exit_time": "2026-09-29 16:00 ET",
@@ -131233,7 +132871,7 @@
       ]
     },
     {
-      "id": 150,
+      "id": 152,
       "date": "2026-09-29",
       "entry_time": "2026-09-29 09:30 ET",
       "exit_time": "2026-09-29 16:00 ET",
@@ -132046,7 +133684,7 @@
       ]
     },
     {
-      "id": 151,
+      "id": 153,
       "date": "2026-10-08",
       "entry_time": "2026-10-08 09:45 ET",
       "exit_time": "2026-10-08 09:50 ET",
@@ -132859,7 +134497,7 @@
       ]
     },
     {
-      "id": 152,
+      "id": 154,
       "date": "2026-10-08",
       "entry_time": "2026-10-08 09:45 ET",
       "exit_time": "2026-10-08 10:10 ET",
@@ -133672,7 +135310,7 @@
       ]
     },
     {
-      "id": 153,
+      "id": 155,
       "date": "2026-10-08",
       "entry_time": "2026-10-08 10:00 ET",
       "exit_time": "2026-10-08 10:20 ET",
@@ -134485,7 +136123,7 @@
       ]
     },
     {
-      "id": 154,
+      "id": 156,
       "date": "2026-10-09",
       "entry_time": "2026-10-09 09:30 ET",
       "exit_time": "2026-10-09 09:40 ET",
@@ -135298,7 +136936,7 @@
       ]
     },
     {
-      "id": 155,
+      "id": 157,
       "date": "2026-10-09",
       "entry_time": "2026-10-09 09:30 ET",
       "exit_time": "2026-10-09 09:40 ET",
@@ -136111,7 +137749,7 @@
       ]
     },
     {
-      "id": 156,
+      "id": 158,
       "date": "2026-10-09",
       "entry_time": "2026-10-09 09:40 ET",
       "exit_time": "2026-10-09 09:45 ET",
@@ -136924,7 +138562,7 @@
       ]
     },
     {
-      "id": 157,
+      "id": 159,
       "date": "2026-10-13",
       "entry_time": "2026-10-13 09:40 ET",
       "exit_time": "2026-10-13 15:10 ET",
@@ -137737,7 +139375,7 @@
       ]
     },
     {
-      "id": 158,
+      "id": 160,
       "date": "2026-10-13",
       "entry_time": "2026-10-13 09:40 ET",
       "exit_time": "2026-10-13 09:45 ET",
@@ -138550,7 +140188,7 @@
       ]
     },
     {
-      "id": 159,
+      "id": 161,
       "date": "2026-10-15",
       "entry_time": "2026-10-15 10:05 ET",
       "exit_time": "2026-10-15 16:00 ET",
@@ -139363,7 +141001,7 @@
       ]
     },
     {
-      "id": 160,
+      "id": 162,
       "date": "2026-10-15",
       "entry_time": "2026-10-15 10:05 ET",
       "exit_time": "2026-10-15 16:00 ET",
@@ -140176,7 +141814,7 @@
       ]
     },
     {
-      "id": 161,
+      "id": 163,
       "date": "2026-10-19",
       "entry_time": "2026-10-19 09:45 ET",
       "exit_time": "2026-10-19 09:50 ET",
@@ -140989,7 +142627,7 @@
       ]
     },
     {
-      "id": 162,
+      "id": 164,
       "date": "2026-10-19",
       "entry_time": "2026-10-19 10:15 ET",
       "exit_time": "2026-10-19 15:55 ET",
@@ -141802,7 +143440,7 @@
       ]
     },
     {
-      "id": 163,
+      "id": 165,
       "date": "2026-10-19",
       "entry_time": "2026-10-19 10:35 ET",
       "exit_time": "2026-10-19 12:50 ET",
@@ -142615,7 +144253,7 @@
       ]
     },
     {
-      "id": 164,
+      "id": 166,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:50 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -143428,7 +145066,7 @@
       ]
     },
     {
-      "id": 165,
+      "id": 167,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:50 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -144241,7 +145879,7 @@
       ]
     },
     {
-      "id": 166,
+      "id": 168,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:50 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -145054,7 +146692,7 @@
       ]
     },
     {
-      "id": 167,
+      "id": 169,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:45 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -145867,7 +147505,7 @@
       ]
     },
     {
-      "id": 168,
+      "id": 170,
       "date": "2026-10-20",
       "entry_time": "2026-10-20 09:45 ET",
       "exit_time": "2026-10-20 16:00 ET",
@@ -146680,7 +148318,7 @@
       ]
     },
     {
-      "id": 169,
+      "id": 171,
       "date": "2026-10-21",
       "entry_time": "2026-10-21 10:00 ET",
       "exit_time": "2026-10-21 10:05 ET",
@@ -147493,7 +149131,7 @@
       ]
     },
     {
-      "id": 170,
+      "id": 172,
       "date": "2026-10-21",
       "entry_time": "2026-10-21 10:05 ET",
       "exit_time": "2026-10-21 11:10 ET",
@@ -148306,7 +149944,7 @@
       ]
     },
     {
-      "id": 171,
+      "id": 173,
       "date": "2026-10-21",
       "entry_time": "2026-10-21 10:10 ET",
       "exit_time": "2026-10-21 10:20 ET",
@@ -149119,7 +150757,7 @@
       ]
     },
     {
-      "id": 172,
+      "id": 174,
       "date": "2026-10-22",
       "entry_time": "2026-10-22 09:30 ET",
       "exit_time": "2026-10-22 09:40 ET",
@@ -149932,7 +151570,7 @@
       ]
     },
     {
-      "id": 173,
+      "id": 175,
       "date": "2026-10-22",
       "entry_time": "2026-10-22 10:05 ET",
       "exit_time": "2026-10-22 16:00 ET",
@@ -150745,7 +152383,7 @@
       ]
     },
     {
-      "id": 174,
+      "id": 176,
       "date": "2026-10-22",
       "entry_time": "2026-10-22 10:00 ET",
       "exit_time": "2026-10-22 10:05 ET",
@@ -151558,7 +153196,7 @@
       ]
     },
     {
-      "id": 175,
+      "id": 177,
       "date": "2026-10-28",
       "entry_time": "2026-10-28 09:45 ET",
       "exit_time": "2026-10-28 09:50 ET",
@@ -152371,7 +154009,7 @@
       ]
     },
     {
-      "id": 176,
+      "id": 178,
       "date": "2026-10-28",
       "entry_time": "2026-10-28 09:45 ET",
       "exit_time": "2026-10-28 12:50 ET",
@@ -153184,7 +154822,7 @@
       ]
     },
     {
-      "id": 177,
+      "id": 179,
       "date": "2026-10-29",
       "entry_time": "2026-10-29 09:40 ET",
       "exit_time": "2026-10-29 16:00 ET",
@@ -153997,7 +155635,7 @@
       ]
     },
     {
-      "id": 178,
+      "id": 180,
       "date": "2026-10-29",
       "entry_time": "2026-10-29 10:00 ET",
       "exit_time": "2026-10-29 13:45 ET",
@@ -154810,7 +156448,7 @@
       ]
     },
     {
-      "id": 179,
+      "id": 181,
       "date": "2026-10-29",
       "entry_time": "2026-10-29 10:00 ET",
       "exit_time": "2026-10-29 13:45 ET",
@@ -155623,7 +157261,7 @@
       ]
     },
     {
-      "id": 180,
+      "id": 182,
       "date": "2026-11-12",
       "entry_time": "2026-11-12 09:30 ET",
       "exit_time": "2026-11-12 11:05 ET",
@@ -156436,7 +158074,7 @@
       ]
     },
     {
-      "id": 181,
+      "id": 183,
       "date": "2026-11-12",
       "entry_time": "2026-11-12 10:05 ET",
       "exit_time": "2026-11-12 16:00 ET",
@@ -157249,7 +158887,7 @@
       ]
     },
     {
-      "id": 182,
+      "id": 184,
       "date": "2026-11-13",
       "entry_time": "2026-11-13 09:30 ET",
       "exit_time": "2026-11-13 10:00 ET",
@@ -158062,7 +159700,7 @@
       ]
     },
     {
-      "id": 183,
+      "id": 185,
       "date": "2026-11-13",
       "entry_time": "2026-11-13 09:30 ET",
       "exit_time": "2026-11-13 10:10 ET",
@@ -158875,7 +160513,7 @@
       ]
     },
     {
-      "id": 184,
+      "id": 186,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:30 ET",
       "exit_time": "2026-11-17 09:35 ET",
@@ -159688,7 +161326,7 @@
       ]
     },
     {
-      "id": 185,
+      "id": 187,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:30 ET",
       "exit_time": "2026-11-17 09:55 ET",
@@ -160501,7 +162139,7 @@
       ]
     },
     {
-      "id": 186,
+      "id": 188,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 10:05 ET",
       "exit_time": "2026-11-17 16:00 ET",
@@ -161314,7 +162952,7 @@
       ]
     },
     {
-      "id": 187,
+      "id": 189,
       "date": "2026-11-17",
       "entry_time": "2026-11-17 09:40 ET",
       "exit_time": "2026-11-17 09:50 ET",
@@ -162127,7 +163765,7 @@
       ]
     },
     {
-      "id": 188,
+      "id": 190,
       "date": "2026-11-19",
       "entry_time": "2026-11-19 09:30 ET",
       "exit_time": "2026-11-19 09:35 ET",
@@ -162940,7 +164578,7 @@
       ]
     },
     {
-      "id": 189,
+      "id": 191,
       "date": "2026-11-20",
       "entry_time": "2026-11-20 09:35 ET",
       "exit_time": "2026-11-20 09:40 ET",
@@ -163753,7 +165391,7 @@
       ]
     },
     {
-      "id": 190,
+      "id": 192,
       "date": "2026-11-20",
       "entry_time": "2026-11-20 10:15 ET",
       "exit_time": "2026-11-20 14:30 ET",
@@ -164566,7 +166204,7 @@
       ]
     },
     {
-      "id": 191,
+      "id": 193,
       "date": "2026-11-20",
       "entry_time": "2026-11-20 09:55 ET",
       "exit_time": "2026-11-20 10:00 ET",
@@ -165379,7 +167017,7 @@
       ]
     },
     {
-      "id": 192,
+      "id": 194,
       "date": "2026-11-27",
       "entry_time": "2026-11-27 09:45 ET",
       "exit_time": "2026-11-27 09:50 ET",
@@ -165778,7 +167416,7 @@
       ]
     },
     {
-      "id": 193,
+      "id": 195,
       "date": "2026-11-27",
       "entry_time": "2026-11-27 10:25 ET",
       "exit_time": "2026-11-27 12:55 ET",

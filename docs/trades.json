@@ -1,8 +1,8 @@
 {
   "source": "apex-killzone-engine",
   "version": 1,
-  "generated_at": "2026-11-28T03:03:27Z",
-  "total_trades": 193,
+  "generated_at": "2026-12-01T03:43:46Z",
+  "total_trades": 195,
   "instruments": [
     "ES=F",
     "MES=F",
@@ -11,7 +11,7 @@
   ],
   "date_range": {
     "from": "2026-09-22",
-    "to": "2026-11-27"
+    "to": "2026-11-30"
   },
   "trades": [
     {
@@ -4452,6 +4452,52 @@
       "rr_target": 4.0,
       "entry_time": "2026-11-27 10:25 ET",
       "exit_time": "2026-11-27 12:55 ET"
+    },
+    {
+      "id": "trade-MNQF-0194",
+      "timestamp": "2026-11-30T15:50:00Z",
+      "date": "2026-11-30",
+      "instrument": "MNQ=F",
+      "direction": "short",
+      "entry_price": 27067.0,
+      "stop_price": 27079.2,
+      "target_price": 27018.2,
+      "exit_price": 27067.0,
+      "risk_pts": 12.2,
+      "realized_r": 0.0,
+      "result": "breakeven",
+      "setup": "1H FVG",
+      "trigger": "1H FVG",
+      "confirmation": "FVG",
+      "reason": "1H FVG Tap (bearish)",
+      "bars_held": null,
+      "be_active": false,
+      "rr_target": 4.0,
+      "entry_time": "2026-11-30 10:50 ET",
+      "exit_time": "2026-11-30 10:55 ET"
+    },
+    {
+      "id": "trade-NQF-0195",
+      "timestamp": "2026-11-30T15:50:00Z",
+      "date": "2026-11-30",
+      "instrument": "NQ=F",
+      "direction": "short",
+      "entry_price": 27067.5,
+      "stop_price": 27079.52,
+      "target_price": 27019.4,
+      "exit_price": 27067.5,
+      "risk_pts": 12.03,
+      "realized_r": 0.0,
+      "result": "breakeven",
+      "setup": "1H FVG",
+      "trigger": "1H FVG",
+      "confirmation": "FVG",
+      "reason": "1H FVG Tap (bearish)",
+      "bars_held": null,
+      "be_active": false,
+      "rr_target": 4.0,
+      "entry_time": "2026-11-30 10:50 ET",
+      "exit_time": "2026-11-30 10:55 ET"
     }
   ]
 }
