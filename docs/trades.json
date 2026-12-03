@@ -1,7 +1,7 @@
 {
   "source": "apex-killzone-engine",
   "version": 1,
-  "generated_at": "2026-12-03T15:46:16Z",
+  "generated_at": "2026-12-03T20:51:12Z",
   "total_trades": 204,
   "instruments": [
     "ES=F",
@@ -4531,10 +4531,10 @@
       "entry_price": 7386.75,
       "stop_price": 7410.65,
       "target_price": 7291.15,
-      "exit_price": 7392.5,
+      "exit_price": 7410.65,
       "risk_pts": 23.9,
-      "realized_r": -0.241,
-      "result": "eod_close",
+      "realized_r": -1.0,
+      "result": "loss",
       "setup": "4H FVG",
       "trigger": "4H FVG",
       "confirmation": "FVG",
@@ -4543,7 +4543,7 @@
       "be_active": false,
       "rr_target": 4.0,
       "entry_time": "2026-12-03 10:25 ET",
-      "exit_time": "2026-12-03 10:35 ET"
+      "exit_time": "2026-12-03 11:00 ET"
     },
     {
       "id": "trade-ESF-0198",
@@ -4577,10 +4577,10 @@
       "entry_price": 7386.5,
       "stop_price": 7410.4,
       "target_price": 7290.9,
-      "exit_price": 7391.75,
+      "exit_price": 7410.4,
       "risk_pts": 23.9,
-      "realized_r": -0.22,
-      "result": "eod_close",
+      "realized_r": -1.0,
+      "result": "loss",
       "setup": "4H FVG",
       "trigger": "4H FVG",
       "confirmation": "FVG",
@@ -4589,7 +4589,7 @@
       "be_active": false,
       "rr_target": 4.0,
       "entry_time": "2026-12-03 10:25 ET",
-      "exit_time": "2026-12-03 10:35 ET"
+      "exit_time": "2026-12-03 11:00 ET"
     },
     {
       "id": "trade-MESF-0200",
@@ -4623,9 +4623,9 @@
       "entry_price": 7392.25,
       "stop_price": 7402.9,
       "target_price": 7349.65,
-      "exit_price": 7392.5,
+      "exit_price": 7392.25,
       "risk_pts": 10.65,
-      "realized_r": -0.023,
+      "realized_r": 0.0,
       "result": "breakeven",
       "setup": "1H FVG",
       "trigger": "1H FVG",
@@ -4646,10 +4646,10 @@
       "entry_price": 7392.25,
       "stop_price": 7409.78,
       "target_price": 7322.15,
-      "exit_price": 7392.5,
+      "exit_price": 7409.78,
       "risk_pts": 17.52,
-      "realized_r": -0.014,
-      "result": "breakeven",
+      "realized_r": -1.0,
+      "result": "loss",
       "setup": "1H IFVG",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
@@ -4658,7 +4658,7 @@
       "be_active": false,
       "rr_target": 4.0,
       "entry_time": "2026-12-03 10:30 ET",
-      "exit_time": "2026-12-03 10:35 ET"
+      "exit_time": "2026-12-03 11:00 ET"
     },
     {
       "id": "trade-MESF-0203",
@@ -4669,9 +4669,9 @@
       "entry_price": 7392.25,
       "stop_price": 7402.6,
       "target_price": 7350.85,
-      "exit_price": 7391.75,
+      "exit_price": 7392.25,
       "risk_pts": 10.35,
-      "realized_r": 0.048,
+      "realized_r": 0.0,
       "result": "breakeven",
       "setup": "1H FVG",
       "trigger": "1H FVG",
@@ -4692,10 +4692,10 @@
       "entry_price": 7392.25,
       "stop_price": 7409.48,
       "target_price": 7323.35,
-      "exit_price": 7391.75,
+      "exit_price": 7409.48,
       "risk_pts": 17.23,
-      "realized_r": 0.029,
-      "result": "breakeven",
+      "realized_r": -1.0,
+      "result": "loss",
       "setup": "1H IFVG",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
@@ -4704,7 +4704,7 @@
       "be_active": false,
       "rr_target": 4.0,
       "entry_time": "2026-12-03 10:30 ET",
-      "exit_time": "2026-12-03 10:35 ET"
+      "exit_time": "2026-12-03 11:00 ET"
     }
   ]
 }
