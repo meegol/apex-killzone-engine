@@ -1,7 +1,7 @@
 {
   "source": "apex-killzone-engine",
   "version": 1,
-  "generated_at": "2026-12-29T20:42:15Z",
+  "generated_at": "2026-12-30T01:45:52Z",
   "total_trades": 213,
   "instruments": [
     "ES=F",
@@ -4876,9 +4876,9 @@
       "entry_price": 28190.25,
       "stop_price": 28325.65,
       "target_price": 27648.65,
-      "exit_price": 28028.75,
+      "exit_price": 28013.25,
       "risk_pts": 135.4,
-      "realized_r": 1.193,
+      "realized_r": 1.307,
       "result": "eod_close",
       "setup": "1H IFVG",
       "trigger": "1H IFVG",
@@ -4888,7 +4888,7 @@
       "be_active": false,
       "rr_target": 4.0,
       "entry_time": "2026-12-29 10:40 ET",
-      "exit_time": "2026-12-29 15:30 ET"
+      "exit_time": "2026-12-29 16:00 ET"
     },
     {
       "id": "trade-NQF-0213",
@@ -4899,9 +4899,9 @@
       "entry_price": 28190.75,
       "stop_price": 28325.48,
       "target_price": 27651.85,
-      "exit_price": 28027.5,
+      "exit_price": 28012.75,
       "risk_pts": 134.72,
-      "realized_r": 1.212,
+      "realized_r": 1.321,
       "result": "eod_close",
       "setup": "1H IFVG",
       "trigger": "1H IFVG",
@@ -4911,7 +4911,7 @@
       "be_active": false,
       "rr_target": 4.0,
       "entry_time": "2026-12-29 10:40 ET",
-      "exit_time": "2026-12-29 15:30 ET"
+      "exit_time": "2026-12-29 16:00 ET"
     }
   ]
 }

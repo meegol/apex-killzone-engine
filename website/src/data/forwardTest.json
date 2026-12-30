@@ -1,13 +1,13 @@
 {
-  "last_updated": "2026-12-29 15:41:53 ET",
+  "last_updated": "2026-12-29 20:45:40 ET",
   "status": "ACTIVE",
   "execution_frequency": "Daily post-market (5:00 PM ET)",
   "target_rr": "1:4",
   "metrics": {
     "total_trades": 213,
     "win_rate": 45.5,
-    "total_r": 121.85,
-    "profit_factor": 3.44,
+    "total_r": 122.08,
+    "profit_factor": 3.45,
     "winning_trades": 97,
     "losing_trades": 116
   },
@@ -16,10 +16,10 @@
       "symbol": "NQ=F",
       "trades": 52,
       "win_rate": 9.6,
-      "total_r": 28.68,
-      "profit_factor": 3.74,
+      "total_r": 28.79,
+      "profit_factor": 3.75,
       "max_drawdown": 4.2,
-      "expectancy": 0.552
+      "expectancy": 0.554
     },
     "ES=F": {
       "symbol": "ES=F",
@@ -34,10 +34,10 @@
       "symbol": "MNQ=F",
       "trades": 52,
       "win_rate": 9.6,
-      "total_r": 28.61,
-      "profit_factor": 3.74,
+      "total_r": 28.73,
+      "profit_factor": 3.75,
       "max_drawdown": 4.2,
-      "expectancy": 0.55
+      "expectancy": 0.552
     },
     "MES=F": {
       "symbol": "MES=F",
@@ -360,973 +360,973 @@
       "trade": 52,
       "date": "2026-12-29",
       "symbol": "NQ=F",
-      "cumulative_r": 28.64
+      "cumulative_r": 28.75
     },
     {
       "trade": 53,
       "date": "2026-10-19",
       "symbol": "ES=F",
-      "cumulative_r": 27.64
+      "cumulative_r": 27.75
     },
     {
       "trade": 54,
       "date": "2026-10-19",
       "symbol": "ES=F",
-      "cumulative_r": 27.64
+      "cumulative_r": 27.75
     },
     {
       "trade": 55,
       "date": "2026-10-20",
       "symbol": "ES=F",
-      "cumulative_r": 28.71
+      "cumulative_r": 28.82
     },
     {
       "trade": 56,
       "date": "2026-10-20",
       "symbol": "ES=F",
-      "cumulative_r": 29.78
+      "cumulative_r": 29.89
     },
     {
       "trade": 57,
       "date": "2026-10-20",
       "symbol": "ES=F",
-      "cumulative_r": 30.85
+      "cumulative_r": 30.96
     },
     {
       "trade": 58,
       "date": "2026-10-20",
       "symbol": "ES=F",
-      "cumulative_r": 32.37
+      "cumulative_r": 32.48
     },
     {
       "trade": 59,
       "date": "2026-10-20",
       "symbol": "ES=F",
-      "cumulative_r": 33.6
+      "cumulative_r": 33.71
     },
     {
       "trade": 60,
       "date": "2026-10-21",
       "symbol": "ES=F",
-      "cumulative_r": 32.6
+      "cumulative_r": 32.71
     },
     {
       "trade": 61,
       "date": "2026-10-21",
       "symbol": "ES=F",
-      "cumulative_r": 36.6
+      "cumulative_r": 36.71
     },
     {
       "trade": 62,
       "date": "2026-10-21",
       "symbol": "ES=F",
-      "cumulative_r": 36.6
+      "cumulative_r": 36.71
     },
     {
       "trade": 63,
       "date": "2026-10-22",
       "symbol": "ES=F",
-      "cumulative_r": 36.6
+      "cumulative_r": 36.71
     },
     {
       "trade": 64,
       "date": "2026-10-22",
       "symbol": "ES=F",
-      "cumulative_r": 37.35
+      "cumulative_r": 37.46
     },
     {
       "trade": 65,
       "date": "2026-10-22",
       "symbol": "ES=F",
-      "cumulative_r": 38.26
+      "cumulative_r": 38.37
     },
     {
       "trade": 66,
       "date": "2026-10-28",
       "symbol": "ES=F",
-      "cumulative_r": 38.26
+      "cumulative_r": 38.37
     },
     {
       "trade": 67,
       "date": "2026-10-28",
       "symbol": "ES=F",
-      "cumulative_r": 42.26
+      "cumulative_r": 42.37
     },
     {
       "trade": 68,
       "date": "2026-10-29",
       "symbol": "ES=F",
-      "cumulative_r": 41.78
+      "cumulative_r": 41.88
     },
     {
       "trade": 69,
       "date": "2026-10-29",
       "symbol": "ES=F",
-      "cumulative_r": 40.78
+      "cumulative_r": 40.88
     },
     {
       "trade": 70,
       "date": "2026-10-29",
       "symbol": "ES=F",
-      "cumulative_r": 39.78
+      "cumulative_r": 39.88
     },
     {
       "trade": 71,
       "date": "2026-11-12",
       "symbol": "ES=F",
-      "cumulative_r": 43.78
+      "cumulative_r": 43.88
     },
     {
       "trade": 72,
       "date": "2026-11-12",
       "symbol": "ES=F",
-      "cumulative_r": 44.41
+      "cumulative_r": 44.51
     },
     {
       "trade": 73,
       "date": "2026-11-13",
       "symbol": "ES=F",
-      "cumulative_r": 45.91
+      "cumulative_r": 46.01
     },
     {
       "trade": 74,
       "date": "2026-11-13",
       "symbol": "ES=F",
-      "cumulative_r": 49.91
+      "cumulative_r": 50.01
     },
     {
       "trade": 75,
       "date": "2026-11-13",
       "symbol": "ES=F",
-      "cumulative_r": 53.91
+      "cumulative_r": 54.01
     },
     {
       "trade": 76,
       "date": "2026-11-17",
       "symbol": "ES=F",
-      "cumulative_r": 52.91
+      "cumulative_r": 53.01
     },
     {
       "trade": 77,
       "date": "2026-11-17",
       "symbol": "ES=F",
-      "cumulative_r": 51.91
+      "cumulative_r": 52.01
     },
     {
       "trade": 78,
       "date": "2026-11-17",
       "symbol": "ES=F",
-      "cumulative_r": 50.91
+      "cumulative_r": 51.01
     },
     {
       "trade": 79,
       "date": "2026-11-19",
       "symbol": "ES=F",
-      "cumulative_r": 50.91
+      "cumulative_r": 51.01
     },
     {
       "trade": 80,
       "date": "2026-11-20",
       "symbol": "ES=F",
-      "cumulative_r": 50.91
+      "cumulative_r": 51.01
     },
     {
       "trade": 81,
       "date": "2026-11-20",
       "symbol": "ES=F",
-      "cumulative_r": 54.91
+      "cumulative_r": 55.01
     },
     {
       "trade": 82,
       "date": "2026-11-20",
       "symbol": "ES=F",
-      "cumulative_r": 54.91
+      "cumulative_r": 55.01
     },
     {
       "trade": 83,
       "date": "2026-11-27",
       "symbol": "ES=F",
-      "cumulative_r": 54.91
+      "cumulative_r": 55.01
     },
     {
       "trade": 84,
       "date": "2026-11-27",
       "symbol": "ES=F",
-      "cumulative_r": 57.56
+      "cumulative_r": 57.66
     },
     {
       "trade": 85,
       "date": "2026-12-01",
       "symbol": "ES=F",
-      "cumulative_r": 61.56
+      "cumulative_r": 61.66
     },
     {
       "trade": 86,
       "date": "2026-12-03",
       "symbol": "ES=F",
-      "cumulative_r": 60.56
+      "cumulative_r": 60.66
     },
     {
       "trade": 87,
       "date": "2026-12-03",
       "symbol": "ES=F",
-      "cumulative_r": 59.56
+      "cumulative_r": 59.66
     },
     {
       "trade": 88,
       "date": "2026-12-03",
       "symbol": "ES=F",
-      "cumulative_r": 59.56
+      "cumulative_r": 59.66
     },
     {
       "trade": 89,
       "date": "2026-12-03",
       "symbol": "ES=F",
-      "cumulative_r": 58.56
+      "cumulative_r": 58.66
     },
     {
       "trade": 90,
       "date": "2026-12-04",
       "symbol": "ES=F",
-      "cumulative_r": 58.56
+      "cumulative_r": 58.66
     },
     {
       "trade": 91,
       "date": "2026-12-04",
       "symbol": "ES=F",
-      "cumulative_r": 58.56
+      "cumulative_r": 58.66
     },
     {
       "trade": 92,
       "date": "2026-12-04",
       "symbol": "ES=F",
-      "cumulative_r": 59.95
+      "cumulative_r": 60.05
     },
     {
       "trade": 93,
       "date": "2026-12-08",
       "symbol": "ES=F",
-      "cumulative_r": 59.95
+      "cumulative_r": 60.05
     },
     {
       "trade": 94,
       "date": "2026-12-10",
       "symbol": "ES=F",
-      "cumulative_r": 59.95
+      "cumulative_r": 60.05
     },
     {
       "trade": 95,
       "date": "2026-12-10",
       "symbol": "ES=F",
-      "cumulative_r": 58.95
+      "cumulative_r": 59.05
     },
     {
       "trade": 96,
       "date": "2026-12-10",
       "symbol": "ES=F",
-      "cumulative_r": 57.95
+      "cumulative_r": 58.05
     },
     {
       "trade": 97,
       "date": "2026-12-10",
       "symbol": "ES=F",
-      "cumulative_r": 57.95
+      "cumulative_r": 58.05
     },
     {
       "trade": 98,
       "date": "2026-12-21",
       "symbol": "ES=F",
-      "cumulative_r": 57.95
+      "cumulative_r": 58.05
     },
     {
       "trade": 99,
       "date": "2026-12-23",
       "symbol": "ES=F",
-      "cumulative_r": 56.95
+      "cumulative_r": 57.05
     },
     {
       "trade": 100,
       "date": "2026-12-23",
       "symbol": "ES=F",
-      "cumulative_r": 55.95
+      "cumulative_r": 56.05
     },
     {
       "trade": 101,
       "date": "2026-12-23",
       "symbol": "ES=F",
-      "cumulative_r": 55.95
+      "cumulative_r": 56.05
     },
     {
       "trade": 102,
       "date": "2026-12-23",
       "symbol": "ES=F",
-      "cumulative_r": 55.95
+      "cumulative_r": 56.05
     },
     {
       "trade": 103,
       "date": "2026-12-24",
       "symbol": "ES=F",
-      "cumulative_r": 58.39
+      "cumulative_r": 58.48
     },
     {
       "trade": 104,
       "date": "2026-12-28",
       "symbol": "ES=F",
-      "cumulative_r": 58.39
+      "cumulative_r": 58.48
     },
     {
       "trade": 105,
       "date": "2026-12-28",
       "symbol": "ES=F",
-      "cumulative_r": 61.05
+      "cumulative_r": 61.14
     },
     {
       "trade": 106,
       "date": "2026-12-28",
       "symbol": "ES=F",
-      "cumulative_r": 61.53
+      "cumulative_r": 61.62
     },
     {
       "trade": 107,
       "date": "2026-10-19",
       "symbol": "MNQ=F",
-      "cumulative_r": 61.07
+      "cumulative_r": 61.16
     },
     {
       "trade": 108,
       "date": "2026-10-20",
       "symbol": "MNQ=F",
-      "cumulative_r": 61.43
+      "cumulative_r": 61.52
     },
     {
       "trade": 109,
       "date": "2026-10-20",
       "symbol": "MNQ=F",
-      "cumulative_r": 61.79
+      "cumulative_r": 61.88
     },
     {
       "trade": 110,
       "date": "2026-10-20",
       "symbol": "MNQ=F",
-      "cumulative_r": 62.15
+      "cumulative_r": 62.24
     },
     {
       "trade": 111,
       "date": "2026-10-20",
       "symbol": "MNQ=F",
-      "cumulative_r": 62.59
+      "cumulative_r": 62.68
     },
     {
       "trade": 112,
       "date": "2026-10-21",
       "symbol": "MNQ=F",
-      "cumulative_r": 62.59
+      "cumulative_r": 62.68
     },
     {
       "trade": 113,
       "date": "2026-10-21",
       "symbol": "MNQ=F",
-      "cumulative_r": 62.59
+      "cumulative_r": 62.68
     },
     {
       "trade": 114,
       "date": "2026-10-21",
       "symbol": "MNQ=F",
-      "cumulative_r": 65.33
+      "cumulative_r": 65.42
     },
     {
       "trade": 115,
       "date": "2026-10-22",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.97
+      "cumulative_r": 68.06
     },
     {
       "trade": 116,
       "date": "2026-10-22",
       "symbol": "MNQ=F",
-      "cumulative_r": 70.11
+      "cumulative_r": 70.2
     },
     {
       "trade": 117,
       "date": "2026-10-22",
       "symbol": "MNQ=F",
-      "cumulative_r": 69.11
+      "cumulative_r": 69.2
     },
     {
       "trade": 118,
       "date": "2026-10-23",
       "symbol": "MNQ=F",
-      "cumulative_r": 69.11
+      "cumulative_r": 69.2
     },
     {
       "trade": 119,
       "date": "2026-10-23",
       "symbol": "MNQ=F",
-      "cumulative_r": 69.11
+      "cumulative_r": 69.2
     },
     {
       "trade": 120,
       "date": "2026-10-29",
       "symbol": "MNQ=F",
-      "cumulative_r": 69.11
+      "cumulative_r": 69.2
     },
     {
       "trade": 121,
       "date": "2026-10-29",
       "symbol": "MNQ=F",
-      "cumulative_r": 68.11
+      "cumulative_r": 68.2
     },
     {
       "trade": 122,
       "date": "2026-10-29",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.11
+      "cumulative_r": 67.2
     },
     {
       "trade": 123,
       "date": "2026-11-02",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.11
+      "cumulative_r": 67.2
     },
     {
       "trade": 124,
       "date": "2026-11-02",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.11
+      "cumulative_r": 67.2
     },
     {
       "trade": 125,
       "date": "2026-11-10",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.59
+      "cumulative_r": 67.68
     },
     {
       "trade": 126,
       "date": "2026-11-11",
       "symbol": "MNQ=F",
-      "cumulative_r": 66.59
+      "cumulative_r": 66.68
     },
     {
       "trade": 127,
       "date": "2026-11-11",
       "symbol": "MNQ=F",
-      "cumulative_r": 66.82
+      "cumulative_r": 66.91
     },
     {
       "trade": 128,
       "date": "2026-11-11",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.32
+      "cumulative_r": 67.41
     },
     {
       "trade": 129,
       "date": "2026-11-12",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.42
+      "cumulative_r": 67.51
     },
     {
       "trade": 130,
       "date": "2026-11-12",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.52
+      "cumulative_r": 67.61
     },
     {
       "trade": 131,
       "date": "2026-11-12",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.62
+      "cumulative_r": 67.71
     },
     {
       "trade": 132,
       "date": "2026-11-12",
       "symbol": "MNQ=F",
-      "cumulative_r": 68.61
+      "cumulative_r": 68.7
     },
     {
       "trade": 133,
       "date": "2026-11-17",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.61
+      "cumulative_r": 67.7
     },
     {
       "trade": 134,
       "date": "2026-11-17",
       "symbol": "MNQ=F",
-      "cumulative_r": 67.76
+      "cumulative_r": 67.85
     },
     {
       "trade": 135,
       "date": "2026-11-20",
       "symbol": "MNQ=F",
-      "cumulative_r": 69.68
+      "cumulative_r": 69.77
     },
     {
       "trade": 136,
       "date": "2026-11-27",
       "symbol": "MNQ=F",
-      "cumulative_r": 71.75
+      "cumulative_r": 71.84
     },
     {
       "trade": 137,
       "date": "2026-11-27",
       "symbol": "MNQ=F",
-      "cumulative_r": 75.75
+      "cumulative_r": 75.84
     },
     {
       "trade": 138,
       "date": "2026-11-30",
       "symbol": "MNQ=F",
-      "cumulative_r": 75.75
+      "cumulative_r": 75.84
     },
     {
       "trade": 139,
       "date": "2026-12-02",
       "symbol": "MNQ=F",
-      "cumulative_r": 79.75
+      "cumulative_r": 79.84
     },
     {
       "trade": 140,
       "date": "2026-12-04",
       "symbol": "MNQ=F",
-      "cumulative_r": 79.75
+      "cumulative_r": 79.84
     },
     {
       "trade": 141,
       "date": "2026-12-04",
       "symbol": "MNQ=F",
-      "cumulative_r": 79.89
+      "cumulative_r": 79.98
     },
     {
       "trade": 142,
       "date": "2026-12-04",
       "symbol": "MNQ=F",
-      "cumulative_r": 80.01
+      "cumulative_r": 80.1
     },
     {
       "trade": 143,
       "date": "2026-12-04",
       "symbol": "MNQ=F",
-      "cumulative_r": 81.12
+      "cumulative_r": 81.21
     },
     {
       "trade": 144,
       "date": "2026-12-08",
       "symbol": "MNQ=F",
-      "cumulative_r": 80.12
+      "cumulative_r": 80.21
     },
     {
       "trade": 145,
       "date": "2026-12-08",
       "symbol": "MNQ=F",
-      "cumulative_r": 79.12
+      "cumulative_r": 79.21
     },
     {
       "trade": 146,
       "date": "2026-12-08",
       "symbol": "MNQ=F",
-      "cumulative_r": 79.12
+      "cumulative_r": 79.21
     },
     {
       "trade": 147,
       "date": "2026-12-10",
       "symbol": "MNQ=F",
-      "cumulative_r": 78.12
+      "cumulative_r": 78.21
     },
     {
       "trade": 148,
       "date": "2026-12-10",
       "symbol": "MNQ=F",
-      "cumulative_r": 78.92
+      "cumulative_r": 79.01
     },
     {
       "trade": 149,
       "date": "2026-12-10",
       "symbol": "MNQ=F",
-      "cumulative_r": 78.92
+      "cumulative_r": 79.01
     },
     {
       "trade": 150,
       "date": "2026-12-16",
       "symbol": "MNQ=F",
-      "cumulative_r": 78.92
+      "cumulative_r": 79.01
     },
     {
       "trade": 151,
       "date": "2026-12-16",
       "symbol": "MNQ=F",
-      "cumulative_r": 78.92
+      "cumulative_r": 79.01
     },
     {
       "trade": 152,
       "date": "2026-12-16",
       "symbol": "MNQ=F",
-      "cumulative_r": 77.92
+      "cumulative_r": 78.01
     },
     {
       "trade": 153,
       "date": "2026-12-16",
       "symbol": "MNQ=F",
-      "cumulative_r": 76.92
+      "cumulative_r": 77.01
     },
     {
       "trade": 154,
       "date": "2026-12-23",
       "symbol": "MNQ=F",
-      "cumulative_r": 80.92
+      "cumulative_r": 81.01
     },
     {
       "trade": 155,
       "date": "2026-12-24",
       "symbol": "MNQ=F",
-      "cumulative_r": 80.94
+      "cumulative_r": 81.03
     },
     {
       "trade": 156,
       "date": "2026-12-28",
       "symbol": "MNQ=F",
-      "cumulative_r": 84.94
+      "cumulative_r": 85.03
     },
     {
       "trade": 157,
       "date": "2026-12-29",
       "symbol": "MNQ=F",
-      "cumulative_r": 88.94
+      "cumulative_r": 89.03
     },
     {
       "trade": 158,
       "date": "2026-12-29",
       "symbol": "MNQ=F",
-      "cumulative_r": 90.13
+      "cumulative_r": 90.34
     },
     {
       "trade": 159,
       "date": "2026-10-19",
       "symbol": "MES=F",
-      "cumulative_r": 90.13
+      "cumulative_r": 90.34
     },
     {
       "trade": 160,
       "date": "2026-10-19",
       "symbol": "MES=F",
-      "cumulative_r": 89.13
+      "cumulative_r": 89.34
     },
     {
       "trade": 161,
       "date": "2026-10-19",
       "symbol": "MES=F",
-      "cumulative_r": 89.13
+      "cumulative_r": 89.34
     },
     {
       "trade": 162,
       "date": "2026-10-20",
       "symbol": "MES=F",
-      "cumulative_r": 90.2
+      "cumulative_r": 90.41
     },
     {
       "trade": 163,
       "date": "2026-10-20",
       "symbol": "MES=F",
-      "cumulative_r": 91.27
+      "cumulative_r": 91.48
     },
     {
       "trade": 164,
       "date": "2026-10-20",
       "symbol": "MES=F",
-      "cumulative_r": 92.34
+      "cumulative_r": 92.55
     },
     {
       "trade": 165,
       "date": "2026-10-20",
       "symbol": "MES=F",
-      "cumulative_r": 93.86
+      "cumulative_r": 94.07
     },
     {
       "trade": 166,
       "date": "2026-10-20",
       "symbol": "MES=F",
-      "cumulative_r": 95.11
+      "cumulative_r": 95.32
     },
     {
       "trade": 167,
       "date": "2026-10-21",
       "symbol": "MES=F",
-      "cumulative_r": 94.11
+      "cumulative_r": 94.32
     },
     {
       "trade": 168,
       "date": "2026-10-21",
       "symbol": "MES=F",
-      "cumulative_r": 98.11
+      "cumulative_r": 98.32
     },
     {
       "trade": 169,
       "date": "2026-10-21",
       "symbol": "MES=F",
-      "cumulative_r": 98.11
+      "cumulative_r": 98.32
     },
     {
       "trade": 170,
       "date": "2026-10-22",
       "symbol": "MES=F",
-      "cumulative_r": 98.11
+      "cumulative_r": 98.32
     },
     {
       "trade": 171,
       "date": "2026-10-22",
       "symbol": "MES=F",
-      "cumulative_r": 98.94
+      "cumulative_r": 99.15
     },
     {
       "trade": 172,
       "date": "2026-10-22",
       "symbol": "MES=F",
-      "cumulative_r": 98.94
+      "cumulative_r": 99.15
     },
     {
       "trade": 173,
       "date": "2026-10-28",
       "symbol": "MES=F",
-      "cumulative_r": 98.94
+      "cumulative_r": 99.15
     },
     {
       "trade": 174,
       "date": "2026-10-28",
       "symbol": "MES=F",
-      "cumulative_r": 102.94
+      "cumulative_r": 103.15
     },
     {
       "trade": 175,
       "date": "2026-10-29",
       "symbol": "MES=F",
-      "cumulative_r": 102.46
+      "cumulative_r": 102.67
     },
     {
       "trade": 176,
       "date": "2026-10-29",
       "symbol": "MES=F",
-      "cumulative_r": 101.46
+      "cumulative_r": 101.67
     },
     {
       "trade": 177,
       "date": "2026-10-29",
       "symbol": "MES=F",
-      "cumulative_r": 100.46
+      "cumulative_r": 100.67
     },
     {
       "trade": 178,
       "date": "2026-11-12",
       "symbol": "MES=F",
-      "cumulative_r": 104.46
+      "cumulative_r": 104.67
     },
     {
       "trade": 179,
       "date": "2026-11-12",
       "symbol": "MES=F",
-      "cumulative_r": 105.11
+      "cumulative_r": 105.32
     },
     {
       "trade": 180,
       "date": "2026-11-13",
       "symbol": "MES=F",
-      "cumulative_r": 109.11
+      "cumulative_r": 109.32
     },
     {
       "trade": 181,
       "date": "2026-11-13",
       "symbol": "MES=F",
-      "cumulative_r": 113.11
+      "cumulative_r": 113.32
     },
     {
       "trade": 182,
       "date": "2026-11-17",
       "symbol": "MES=F",
-      "cumulative_r": 112.11
+      "cumulative_r": 112.32
     },
     {
       "trade": 183,
       "date": "2026-11-17",
       "symbol": "MES=F",
-      "cumulative_r": 111.11
+      "cumulative_r": 111.32
     },
     {
       "trade": 184,
       "date": "2026-11-17",
       "symbol": "MES=F",
-      "cumulative_r": 112.25
+      "cumulative_r": 112.46
     },
     {
       "trade": 185,
       "date": "2026-11-17",
       "symbol": "MES=F",
-      "cumulative_r": 111.25
+      "cumulative_r": 111.46
     },
     {
       "trade": 186,
       "date": "2026-11-19",
       "symbol": "MES=F",
-      "cumulative_r": 111.25
+      "cumulative_r": 111.46
     },
     {
       "trade": 187,
       "date": "2026-11-20",
       "symbol": "MES=F",
-      "cumulative_r": 111.25
+      "cumulative_r": 111.46
     },
     {
       "trade": 188,
       "date": "2026-11-20",
       "symbol": "MES=F",
-      "cumulative_r": 115.25
+      "cumulative_r": 115.46
     },
     {
       "trade": 189,
       "date": "2026-11-20",
       "symbol": "MES=F",
-      "cumulative_r": 114.25
+      "cumulative_r": 114.46
     },
     {
       "trade": 190,
       "date": "2026-11-27",
       "symbol": "MES=F",
-      "cumulative_r": 114.25
+      "cumulative_r": 114.46
     },
     {
       "trade": 191,
       "date": "2026-11-27",
       "symbol": "MES=F",
-      "cumulative_r": 116.91
+      "cumulative_r": 117.12
     },
     {
       "trade": 192,
       "date": "2026-12-01",
       "symbol": "MES=F",
-      "cumulative_r": 120.91
+      "cumulative_r": 121.12
     },
     {
       "trade": 193,
       "date": "2026-12-03",
       "symbol": "MES=F",
-      "cumulative_r": 119.91
+      "cumulative_r": 120.12
     },
     {
       "trade": 194,
       "date": "2026-12-03",
       "symbol": "MES=F",
-      "cumulative_r": 118.91
+      "cumulative_r": 119.12
     },
     {
       "trade": 195,
       "date": "2026-12-03",
       "symbol": "MES=F",
-      "cumulative_r": 118.91
+      "cumulative_r": 119.12
     },
     {
       "trade": 196,
       "date": "2026-12-03",
       "symbol": "MES=F",
-      "cumulative_r": 117.91
+      "cumulative_r": 118.12
     },
     {
       "trade": 197,
       "date": "2026-12-04",
       "symbol": "MES=F",
-      "cumulative_r": 117.91
+      "cumulative_r": 118.12
     },
     {
       "trade": 198,
       "date": "2026-12-04",
       "symbol": "MES=F",
-      "cumulative_r": 117.91
+      "cumulative_r": 118.12
     },
     {
       "trade": 199,
       "date": "2026-12-04",
       "symbol": "MES=F",
-      "cumulative_r": 119.28
+      "cumulative_r": 119.49
     },
     {
       "trade": 200,
       "date": "2026-12-08",
       "symbol": "MES=F",
-      "cumulative_r": 119.28
+      "cumulative_r": 119.49
     },
     {
       "trade": 201,
       "date": "2026-12-10",
       "symbol": "MES=F",
-      "cumulative_r": 119.28
+      "cumulative_r": 119.49
     },
     {
       "trade": 202,
       "date": "2026-12-10",
       "symbol": "MES=F",
-      "cumulative_r": 118.28
+      "cumulative_r": 118.49
     },
     {
       "trade": 203,
       "date": "2026-12-10",
       "symbol": "MES=F",
-      "cumulative_r": 117.28
+      "cumulative_r": 117.49
     },
     {
       "trade": 204,
       "date": "2026-12-10",
       "symbol": "MES=F",
-      "cumulative_r": 117.28
+      "cumulative_r": 117.49
     },
     {
       "trade": 205,
       "date": "2026-12-21",
       "symbol": "MES=F",
-      "cumulative_r": 117.28
+      "cumulative_r": 117.49
     },
     {
       "trade": 206,
       "date": "2026-12-23",
       "symbol": "MES=F",
-      "cumulative_r": 117.28
+      "cumulative_r": 117.49
     },
     {
       "trade": 207,
       "date": "2026-12-23",
       "symbol": "MES=F",
-      "cumulative_r": 116.28
+      "cumulative_r": 116.49
     },
     {
       "trade": 208,
       "date": "2026-12-23",
       "symbol": "MES=F",
-      "cumulative_r": 116.28
+      "cumulative_r": 116.49
     },
     {
       "trade": 209,
       "date": "2026-12-23",
       "symbol": "MES=F",
-      "cumulative_r": 116.28
+      "cumulative_r": 116.49
     },
     {
       "trade": 210,
       "date": "2026-12-24",
       "symbol": "MES=F",
-      "cumulative_r": 118.64
+      "cumulative_r": 118.85
     },
     {
       "trade": 211,
       "date": "2026-12-28",
       "symbol": "MES=F",
-      "cumulative_r": 118.64
+      "cumulative_r": 118.85
     },
     {
       "trade": 212,
       "date": "2026-12-28",
       "symbol": "MES=F",
-      "cumulative_r": 121.3
+      "cumulative_r": 121.51
     },
     {
       "trade": 213,
       "date": "2026-12-28",
       "symbol": "MES=F",
-      "cumulative_r": 121.78
+      "cumulative_r": 121.99
     }
   ],
   "recent_feed": [
@@ -1347,7 +1347,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 121.78,
+      "cumulative_r": 121.99,
       "bars": [
         {
           "time": 1798466400,
@@ -2160,7 +2160,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 121.3,
+      "cumulative_r": 121.51,
       "bars": [
         {
           "time": 1798466400,
@@ -2973,7 +2973,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 118.64,
+      "cumulative_r": 118.85,
       "bars": [
         {
           "time": 1798466400,
@@ -3786,7 +3786,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 118.64,
+      "cumulative_r": 118.85,
       "bars": [
         {
           "time": 1798122600,
@@ -4185,7 +4185,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 116.28,
+      "cumulative_r": 116.49,
       "bars": [
         {
           "time": 1798034400,
@@ -4998,7 +4998,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 116.28,
+      "cumulative_r": 116.49,
       "bars": [
         {
           "time": 1798034400,
@@ -5811,7 +5811,7 @@
       "reason": "4H IFVG Tap (bullish)",
       "trigger": "4H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 116.28,
+      "cumulative_r": 116.49,
       "bars": [
         {
           "time": 1798034400,
@@ -6624,7 +6624,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 117.28,
+      "cumulative_r": 117.49,
       "bars": [
         {
           "time": 1798034400,
@@ -7437,7 +7437,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 117.28,
+      "cumulative_r": 117.49,
       "bars": [
         {
           "time": 1797861600,
@@ -8250,7 +8250,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 117.28,
+      "cumulative_r": 117.49,
       "bars": [
         {
           "time": 1796911200,
@@ -9063,7 +9063,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 117.28,
+      "cumulative_r": 117.49,
       "bars": [
         {
           "time": 1796911200,
@@ -9876,7 +9876,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 118.28,
+      "cumulative_r": 118.49,
       "bars": [
         {
           "time": 1796911200,
@@ -10689,7 +10689,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 119.28,
+      "cumulative_r": 119.49,
       "bars": [
         {
           "time": 1796911200,
@@ -11502,7 +11502,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 119.28,
+      "cumulative_r": 119.49,
       "bars": [
         {
           "time": 1796738400,
@@ -12315,7 +12315,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 119.28,
+      "cumulative_r": 119.49,
       "bars": [
         {
           "time": 1796392800,
@@ -53247,9 +53247,90 @@
           "time_str": "15:30",
           "full_time": "2026-12-29 15:30 ET",
           "open": 28016.5,
-          "high": 28031.5,
+          "high": 28037.25,
           "low": 28011.5,
-          "close": 28027.5
+          "close": 28032.25
+        },
+        {
+          "time": 1798576500,
+          "time_str": "15:35",
+          "full_time": "2026-12-29 15:35 ET",
+          "open": 28032.25,
+          "high": 28033.25,
+          "low": 28019.25,
+          "close": 28020.25
+        },
+        {
+          "time": 1798576800,
+          "time_str": "15:40",
+          "full_time": "2026-12-29 15:40 ET",
+          "open": 28020.25,
+          "high": 28030.0,
+          "low": 28013.5,
+          "close": 28015.0
+        },
+        {
+          "time": 1798577100,
+          "time_str": "15:45",
+          "full_time": "2026-12-29 15:45 ET",
+          "open": 28015.0,
+          "high": 28020.75,
+          "low": 28000.75,
+          "close": 28004.25
+        },
+        {
+          "time": 1798577400,
+          "time_str": "15:50",
+          "full_time": "2026-12-29 15:50 ET",
+          "open": 28004.25,
+          "high": 28026.5,
+          "low": 27987.5,
+          "close": 27989.5
+        },
+        {
+          "time": 1798577700,
+          "time_str": "15:55",
+          "full_time": "2026-12-29 15:55 ET",
+          "open": 27990.25,
+          "high": 28038.75,
+          "low": 27989.75,
+          "close": 28020.25
+        },
+        {
+          "time": 1798578000,
+          "time_str": "16:00",
+          "full_time": "2026-12-29 16:00 ET",
+          "open": 28020.5,
+          "high": 28026.25,
+          "low": 28010.25,
+          "close": 28012.75
+        },
+        {
+          "time": 1798578300,
+          "time_str": "16:05",
+          "full_time": "2026-12-29 16:05 ET",
+          "open": 28013.25,
+          "high": 28014.75,
+          "low": 27997.25,
+          "close": 28007.25
+        },
+        {
+          "time": 1798578600,
+          "time_str": "16:10",
+          "full_time": "2026-12-29 16:10 ET",
+          "open": 28007.25,
+          "high": 28008.25,
+          "low": 27999.0,
+          "close": 28000.5
+        },
+        {
+          "time": 1798578900,
+          "time_str": "16:15",
+          "full_time": "2026-12-29 16:15 ET",
+          "open": 28000.5,
+          "high": 28002.0,
+          "low": 27988.5,
+          "close": 27996.0
         }
       ]
     },
@@ -53257,20 +53338,20 @@
       "id": 52,
       "date": "2026-12-29",
       "entry_time": "2026-12-29 10:40 ET",
-      "exit_time": "2026-12-29 15:30 ET",
+      "exit_time": "2026-12-29 16:00 ET",
       "symbol": "NQ=F",
       "direction": "SHORT",
       "entry": 28190.75,
-      "exit": 28027.5,
+      "exit": 28012.75,
       "sl": 28325.48,
       "tp": 27651.85,
       "risk_pts": 134.72,
       "outcome": "EOD_CLOSE",
-      "pnl_r": 1.212,
+      "pnl_r": 1.321,
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 28.64,
+      "cumulative_r": 28.75,
       "bars": [
         {
           "time": 1798552800,
@@ -53979,9 +54060,90 @@
           "time_str": "15:30",
           "full_time": "2026-12-29 15:30 ET",
           "open": 28016.5,
-          "high": 28031.5,
+          "high": 28037.25,
           "low": 28011.5,
-          "close": 28027.5
+          "close": 28032.25
+        },
+        {
+          "time": 1798576500,
+          "time_str": "15:35",
+          "full_time": "2026-12-29 15:35 ET",
+          "open": 28032.25,
+          "high": 28033.25,
+          "low": 28019.25,
+          "close": 28020.25
+        },
+        {
+          "time": 1798576800,
+          "time_str": "15:40",
+          "full_time": "2026-12-29 15:40 ET",
+          "open": 28020.25,
+          "high": 28030.0,
+          "low": 28013.5,
+          "close": 28015.0
+        },
+        {
+          "time": 1798577100,
+          "time_str": "15:45",
+          "full_time": "2026-12-29 15:45 ET",
+          "open": 28015.0,
+          "high": 28020.75,
+          "low": 28000.75,
+          "close": 28004.25
+        },
+        {
+          "time": 1798577400,
+          "time_str": "15:50",
+          "full_time": "2026-12-29 15:50 ET",
+          "open": 28004.25,
+          "high": 28026.5,
+          "low": 27987.5,
+          "close": 27989.5
+        },
+        {
+          "time": 1798577700,
+          "time_str": "15:55",
+          "full_time": "2026-12-29 15:55 ET",
+          "open": 27990.25,
+          "high": 28038.75,
+          "low": 27989.75,
+          "close": 28020.25
+        },
+        {
+          "time": 1798578000,
+          "time_str": "16:00",
+          "full_time": "2026-12-29 16:00 ET",
+          "open": 28020.5,
+          "high": 28026.25,
+          "low": 28010.25,
+          "close": 28012.75
+        },
+        {
+          "time": 1798578300,
+          "time_str": "16:05",
+          "full_time": "2026-12-29 16:05 ET",
+          "open": 28013.25,
+          "high": 28014.75,
+          "low": 27997.25,
+          "close": 28007.25
+        },
+        {
+          "time": 1798578600,
+          "time_str": "16:10",
+          "full_time": "2026-12-29 16:10 ET",
+          "open": 28007.25,
+          "high": 28008.25,
+          "low": 27999.0,
+          "close": 28000.5
+        },
+        {
+          "time": 1798578900,
+          "time_str": "16:15",
+          "full_time": "2026-12-29 16:15 ET",
+          "open": 28000.5,
+          "high": 28002.0,
+          "low": 27988.5,
+          "close": 27996.0
         }
       ]
     },
@@ -54002,7 +54164,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 27.64,
+      "cumulative_r": 27.75,
       "bars": [
         {
           "time": 1792414800,
@@ -54815,7 +54977,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 27.64,
+      "cumulative_r": 27.75,
       "bars": [
         {
           "time": 1792414800,
@@ -55628,7 +55790,7 @@
       "reason": "Sweep Asia Low + CISD",
       "trigger": "Asia Low",
       "confirmation": "CISD",
-      "cumulative_r": 28.71,
+      "cumulative_r": 28.82,
       "bars": [
         {
           "time": 1792501200,
@@ -56441,7 +56603,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 29.78,
+      "cumulative_r": 29.89,
       "bars": [
         {
           "time": 1792501200,
@@ -57254,7 +57416,7 @@
       "reason": "Sweep HTF Swing Low + CISD",
       "trigger": "HTF Swing Low",
       "confirmation": "CISD",
-      "cumulative_r": 30.85,
+      "cumulative_r": 30.96,
       "bars": [
         {
           "time": 1792501200,
@@ -58067,7 +58229,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 32.37,
+      "cumulative_r": 32.48,
       "bars": [
         {
           "time": 1792501200,
@@ -58880,7 +59042,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 33.6,
+      "cumulative_r": 33.71,
       "bars": [
         {
           "time": 1792501200,
@@ -59693,7 +59855,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 32.6,
+      "cumulative_r": 32.71,
       "bars": [
         {
           "time": 1792587600,
@@ -60506,7 +60668,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 36.6,
+      "cumulative_r": 36.71,
       "bars": [
         {
           "time": 1792587600,
@@ -61319,7 +61481,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 36.6,
+      "cumulative_r": 36.71,
       "bars": [
         {
           "time": 1792587600,
@@ -62132,7 +62294,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 36.6,
+      "cumulative_r": 36.71,
       "bars": [
         {
           "time": 1792674000,
@@ -62945,7 +63107,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 37.35,
+      "cumulative_r": 37.46,
       "bars": [
         {
           "time": 1792674000,
@@ -63758,7 +63920,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 38.26,
+      "cumulative_r": 38.37,
       "bars": [
         {
           "time": 1792674000,
@@ -64571,7 +64733,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 38.26,
+      "cumulative_r": 38.37,
       "bars": [
         {
           "time": 1793192400,
@@ -65384,7 +65546,7 @@
       "reason": "4H IFVG Tap (bearish)",
       "trigger": "4H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 42.26,
+      "cumulative_r": 42.37,
       "bars": [
         {
           "time": 1793192400,
@@ -66197,7 +66359,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 41.78,
+      "cumulative_r": 41.88,
       "bars": [
         {
           "time": 1793278800,
@@ -67010,7 +67172,7 @@
       "reason": "Sweep Asia Low + CISD",
       "trigger": "Asia Low",
       "confirmation": "CISD",
-      "cumulative_r": 40.78,
+      "cumulative_r": 40.88,
       "bars": [
         {
           "time": 1793278800,
@@ -67823,7 +67985,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 39.78,
+      "cumulative_r": 39.88,
       "bars": [
         {
           "time": 1793278800,
@@ -68636,7 +68798,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 43.78,
+      "cumulative_r": 43.88,
       "bars": [
         {
           "time": 1794492000,
@@ -69449,7 +69611,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 44.41,
+      "cumulative_r": 44.51,
       "bars": [
         {
           "time": 1794492000,
@@ -70262,7 +70424,7 @@
       "reason": "Sweep London High + CISD",
       "trigger": "London High",
       "confirmation": "CISD",
-      "cumulative_r": 45.91,
+      "cumulative_r": 46.01,
       "bars": [
         {
           "time": 1794578400,
@@ -71075,7 +71237,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 49.91,
+      "cumulative_r": 50.01,
       "bars": [
         {
           "time": 1794578400,
@@ -71888,7 +72050,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 53.91,
+      "cumulative_r": 54.01,
       "bars": [
         {
           "time": 1794578400,
@@ -72701,7 +72863,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 52.91,
+      "cumulative_r": 53.01,
       "bars": [
         {
           "time": 1794924000,
@@ -73514,7 +73676,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 51.91,
+      "cumulative_r": 52.01,
       "bars": [
         {
           "time": 1794924000,
@@ -74327,7 +74489,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 50.91,
+      "cumulative_r": 51.01,
       "bars": [
         {
           "time": 1794924000,
@@ -75140,7 +75302,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 50.91,
+      "cumulative_r": 51.01,
       "bars": [
         {
           "time": 1795096800,
@@ -75953,7 +76115,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 50.91,
+      "cumulative_r": 51.01,
       "bars": [
         {
           "time": 1795183200,
@@ -76766,7 +76928,7 @@
       "reason": "Sweep London High + CISD",
       "trigger": "London High",
       "confirmation": "CISD",
-      "cumulative_r": 54.91,
+      "cumulative_r": 55.01,
       "bars": [
         {
           "time": 1795183200,
@@ -77579,7 +77741,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 54.91,
+      "cumulative_r": 55.01,
       "bars": [
         {
           "time": 1795183200,
@@ -78392,7 +78554,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 54.91,
+      "cumulative_r": 55.01,
       "bars": [
         {
           "time": 1795789800,
@@ -78791,7 +78953,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 57.56,
+      "cumulative_r": 57.66,
       "bars": [
         {
           "time": 1795789800,
@@ -79190,7 +79352,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 61.56,
+      "cumulative_r": 61.66,
       "bars": [
         {
           "time": 1796133600,
@@ -80003,7 +80165,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 60.56,
+      "cumulative_r": 60.66,
       "bars": [
         {
           "time": 1796306400,
@@ -80816,7 +80978,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 59.56,
+      "cumulative_r": 59.66,
       "bars": [
         {
           "time": 1796306400,
@@ -81629,7 +81791,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 59.56,
+      "cumulative_r": 59.66,
       "bars": [
         {
           "time": 1796306400,
@@ -82442,7 +82604,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 58.56,
+      "cumulative_r": 58.66,
       "bars": [
         {
           "time": 1796306400,
@@ -83255,7 +83417,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 58.56,
+      "cumulative_r": 58.66,
       "bars": [
         {
           "time": 1796392800,
@@ -84068,7 +84230,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 58.56,
+      "cumulative_r": 58.66,
       "bars": [
         {
           "time": 1796392800,
@@ -84881,7 +85043,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 59.95,
+      "cumulative_r": 60.05,
       "bars": [
         {
           "time": 1796392800,
@@ -85694,7 +85856,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 59.95,
+      "cumulative_r": 60.05,
       "bars": [
         {
           "time": 1796738400,
@@ -86507,7 +86669,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 59.95,
+      "cumulative_r": 60.05,
       "bars": [
         {
           "time": 1796911200,
@@ -87320,7 +87482,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 58.95,
+      "cumulative_r": 59.05,
       "bars": [
         {
           "time": 1796911200,
@@ -88133,7 +88295,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 57.95,
+      "cumulative_r": 58.05,
       "bars": [
         {
           "time": 1796911200,
@@ -88946,7 +89108,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 57.95,
+      "cumulative_r": 58.05,
       "bars": [
         {
           "time": 1796911200,
@@ -89759,7 +89921,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 57.95,
+      "cumulative_r": 58.05,
       "bars": [
         {
           "time": 1797861600,
@@ -90572,7 +90734,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 56.95,
+      "cumulative_r": 57.05,
       "bars": [
         {
           "time": 1798034400,
@@ -91385,7 +91547,7 @@
       "reason": "4H IFVG Tap (bullish)",
       "trigger": "4H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 55.95,
+      "cumulative_r": 56.05,
       "bars": [
         {
           "time": 1798034400,
@@ -92198,7 +92360,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 55.95,
+      "cumulative_r": 56.05,
       "bars": [
         {
           "time": 1798034400,
@@ -93011,7 +93173,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 55.95,
+      "cumulative_r": 56.05,
       "bars": [
         {
           "time": 1798034400,
@@ -93824,7 +93986,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 58.39,
+      "cumulative_r": 58.48,
       "bars": [
         {
           "time": 1798122600,
@@ -94223,7 +94385,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 58.39,
+      "cumulative_r": 58.48,
       "bars": [
         {
           "time": 1798466400,
@@ -95036,7 +95198,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 61.05,
+      "cumulative_r": 61.14,
       "bars": [
         {
           "time": 1798466400,
@@ -95849,7 +96011,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 61.53,
+      "cumulative_r": 61.62,
       "bars": [
         {
           "time": 1798466400,
@@ -96662,7 +96824,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 61.07,
+      "cumulative_r": 61.16,
       "bars": [
         {
           "time": 1792414800,
@@ -97475,7 +97637,7 @@
       "reason": "Sweep Asia Low + CISD",
       "trigger": "Asia Low",
       "confirmation": "CISD",
-      "cumulative_r": 61.43,
+      "cumulative_r": 61.52,
       "bars": [
         {
           "time": 1792501200,
@@ -98288,7 +98450,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 61.79,
+      "cumulative_r": 61.88,
       "bars": [
         {
           "time": 1792501200,
@@ -99101,7 +99263,7 @@
       "reason": "Sweep HTF Swing Low + CISD",
       "trigger": "HTF Swing Low",
       "confirmation": "CISD",
-      "cumulative_r": 62.15,
+      "cumulative_r": 62.24,
       "bars": [
         {
           "time": 1792501200,
@@ -99914,7 +100076,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 62.59,
+      "cumulative_r": 62.68,
       "bars": [
         {
           "time": 1792501200,
@@ -100727,7 +100889,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 62.59,
+      "cumulative_r": 62.68,
       "bars": [
         {
           "time": 1792587600,
@@ -101540,7 +101702,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 62.59,
+      "cumulative_r": 62.68,
       "bars": [
         {
           "time": 1792587600,
@@ -102353,7 +102515,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 65.33,
+      "cumulative_r": 65.42,
       "bars": [
         {
           "time": 1792587600,
@@ -103166,7 +103328,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 67.97,
+      "cumulative_r": 68.06,
       "bars": [
         {
           "time": 1792674000,
@@ -103979,7 +104141,7 @@
       "reason": "Sweep London High + CISD",
       "trigger": "London High",
       "confirmation": "CISD",
-      "cumulative_r": 70.11,
+      "cumulative_r": 70.2,
       "bars": [
         {
           "time": 1792674000,
@@ -104792,7 +104954,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 69.11,
+      "cumulative_r": 69.2,
       "bars": [
         {
           "time": 1792674000,
@@ -105605,7 +105767,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 69.11,
+      "cumulative_r": 69.2,
       "bars": [
         {
           "time": 1792760400,
@@ -106418,7 +106580,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 69.11,
+      "cumulative_r": 69.2,
       "bars": [
         {
           "time": 1792760400,
@@ -107231,7 +107393,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 69.11,
+      "cumulative_r": 69.2,
       "bars": [
         {
           "time": 1793278800,
@@ -108044,7 +108206,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 68.11,
+      "cumulative_r": 68.2,
       "bars": [
         {
           "time": 1793278800,
@@ -108857,7 +109019,7 @@
       "reason": "Sweep Asia Low + CISD",
       "trigger": "Asia Low",
       "confirmation": "CISD",
-      "cumulative_r": 67.11,
+      "cumulative_r": 67.2,
       "bars": [
         {
           "time": 1793278800,
@@ -109670,7 +109832,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 67.11,
+      "cumulative_r": 67.2,
       "bars": [
         {
           "time": 1793628000,
@@ -110483,7 +110645,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 67.11,
+      "cumulative_r": 67.2,
       "bars": [
         {
           "time": 1793628000,
@@ -111296,7 +111458,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 67.59,
+      "cumulative_r": 67.68,
       "bars": [
         {
           "time": 1794319200,
@@ -112109,7 +112271,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 66.59,
+      "cumulative_r": 66.68,
       "bars": [
         {
           "time": 1794405600,
@@ -112922,7 +113084,7 @@
       "reason": "4H IFVG Tap (bearish)",
       "trigger": "4H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 66.82,
+      "cumulative_r": 66.91,
       "bars": [
         {
           "time": 1794405600,
@@ -113735,7 +113897,7 @@
       "reason": "Sweep HTF Swing Low + CISD",
       "trigger": "HTF Swing Low",
       "confirmation": "CISD",
-      "cumulative_r": 67.32,
+      "cumulative_r": 67.41,
       "bars": [
         {
           "time": 1794405600,
@@ -114548,7 +114710,7 @@
       "reason": "Sweep Asia Low + CISD",
       "trigger": "Asia Low",
       "confirmation": "CISD",
-      "cumulative_r": 67.42,
+      "cumulative_r": 67.51,
       "bars": [
         {
           "time": 1794492000,
@@ -115361,7 +115523,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 67.52,
+      "cumulative_r": 67.61,
       "bars": [
         {
           "time": 1794492000,
@@ -116174,7 +116336,7 @@
       "reason": "Sweep HTF Swing Low + CISD",
       "trigger": "HTF Swing Low",
       "confirmation": "CISD",
-      "cumulative_r": 67.62,
+      "cumulative_r": 67.71,
       "bars": [
         {
           "time": 1794492000,
@@ -116987,7 +117149,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 68.61,
+      "cumulative_r": 68.7,
       "bars": [
         {
           "time": 1794492000,
@@ -117800,7 +117962,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 67.61,
+      "cumulative_r": 67.7,
       "bars": [
         {
           "time": 1794924000,
@@ -118613,7 +118775,7 @@
       "reason": "4H IFVG Tap (bullish)",
       "trigger": "4H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 67.76,
+      "cumulative_r": 67.85,
       "bars": [
         {
           "time": 1794924000,
@@ -119426,7 +119588,7 @@
       "reason": "Sweep London High + CISD",
       "trigger": "London High",
       "confirmation": "CISD",
-      "cumulative_r": 69.68,
+      "cumulative_r": 69.77,
       "bars": [
         {
           "time": 1795183200,
@@ -120239,7 +120401,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 71.75,
+      "cumulative_r": 71.84,
       "bars": [
         {
           "time": 1795789800,
@@ -120638,7 +120800,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 75.75,
+      "cumulative_r": 75.84,
       "bars": [
         {
           "time": 1795789800,
@@ -121037,7 +121199,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 75.75,
+      "cumulative_r": 75.84,
       "bars": [
         {
           "time": 1796047200,
@@ -121850,7 +122012,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 79.75,
+      "cumulative_r": 79.84,
       "bars": [
         {
           "time": 1796220000,
@@ -122663,7 +122825,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 79.75,
+      "cumulative_r": 79.84,
       "bars": [
         {
           "time": 1796392800,
@@ -123476,7 +123638,7 @@
       "reason": "Sweep HTF Swing High + CISD",
       "trigger": "HTF Swing High",
       "confirmation": "CISD",
-      "cumulative_r": 79.89,
+      "cumulative_r": 79.98,
       "bars": [
         {
           "time": 1796392800,
@@ -124289,7 +124451,7 @@
       "reason": "Sweep London High + CISD",
       "trigger": "London High",
       "confirmation": "CISD",
-      "cumulative_r": 80.01,
+      "cumulative_r": 80.1,
       "bars": [
         {
           "time": 1796392800,
@@ -125102,7 +125264,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 81.12,
+      "cumulative_r": 81.21,
       "bars": [
         {
           "time": 1796392800,
@@ -125915,7 +126077,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 80.12,
+      "cumulative_r": 80.21,
       "bars": [
         {
           "time": 1796738400,
@@ -126728,7 +126890,7 @@
       "reason": "4H IFVG Tap (bullish)",
       "trigger": "4H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 79.12,
+      "cumulative_r": 79.21,
       "bars": [
         {
           "time": 1796738400,
@@ -127541,7 +127703,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 79.12,
+      "cumulative_r": 79.21,
       "bars": [
         {
           "time": 1796738400,
@@ -128354,7 +128516,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 78.12,
+      "cumulative_r": 78.21,
       "bars": [
         {
           "time": 1796911200,
@@ -129167,7 +129329,7 @@
       "reason": "Sweep Asia High + CISD",
       "trigger": "Asia High",
       "confirmation": "CISD",
-      "cumulative_r": 78.92,
+      "cumulative_r": 79.01,
       "bars": [
         {
           "time": 1796911200,
@@ -129980,7 +130142,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 78.92,
+      "cumulative_r": 79.01,
       "bars": [
         {
           "time": 1796911200,
@@ -130793,7 +130955,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 78.92,
+      "cumulative_r": 79.01,
       "bars": [
         {
           "time": 1797429600,
@@ -131606,7 +131768,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 78.92,
+      "cumulative_r": 79.01,
       "bars": [
         {
           "time": 1797429600,
@@ -132419,7 +132581,7 @@
       "reason": "Sweep Asia High + CISD",
       "trigger": "Asia High",
       "confirmation": "CISD",
-      "cumulative_r": 77.92,
+      "cumulative_r": 78.01,
       "bars": [
         {
           "time": 1797429600,
@@ -133232,7 +133394,7 @@
       "reason": "Sweep London High + CISD",
       "trigger": "London High",
       "confirmation": "CISD",
-      "cumulative_r": 76.92,
+      "cumulative_r": 77.01,
       "bars": [
         {
           "time": 1797429600,
@@ -134045,7 +134207,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 80.92,
+      "cumulative_r": 81.01,
       "bars": [
         {
           "time": 1798034400,
@@ -134858,7 +135020,7 @@
       "reason": "4H IFVG Tap (bearish)",
       "trigger": "4H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 80.94,
+      "cumulative_r": 81.03,
       "bars": [
         {
           "time": 1798122600,
@@ -135257,7 +135419,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 84.94,
+      "cumulative_r": 85.03,
       "bars": [
         {
           "time": 1798466400,
@@ -136070,7 +136232,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 88.94,
+      "cumulative_r": 89.03,
       "bars": [
         {
           "time": 1798552800,
@@ -136781,7 +136943,88 @@
           "open": 28016.5,
           "high": 28037.25,
           "low": 28012.0,
-          "close": 28028.75
+          "close": 28032.25
+        },
+        {
+          "time": 1798576500,
+          "time_str": "15:35",
+          "full_time": "2026-12-29 15:35 ET",
+          "open": 28031.75,
+          "high": 28034.0,
+          "low": 28019.25,
+          "close": 28019.75
+        },
+        {
+          "time": 1798576800,
+          "time_str": "15:40",
+          "full_time": "2026-12-29 15:40 ET",
+          "open": 28020.0,
+          "high": 28030.0,
+          "low": 28012.75,
+          "close": 28015.0
+        },
+        {
+          "time": 1798577100,
+          "time_str": "15:45",
+          "full_time": "2026-12-29 15:45 ET",
+          "open": 28014.75,
+          "high": 28021.0,
+          "low": 28000.75,
+          "close": 28004.0
+        },
+        {
+          "time": 1798577400,
+          "time_str": "15:50",
+          "full_time": "2026-12-29 15:50 ET",
+          "open": 28003.75,
+          "high": 28024.75,
+          "low": 27987.0,
+          "close": 27990.0
+        },
+        {
+          "time": 1798577700,
+          "time_str": "15:55",
+          "full_time": "2026-12-29 15:55 ET",
+          "open": 27989.5,
+          "high": 28033.5,
+          "low": 27987.0,
+          "close": 28020.25
+        },
+        {
+          "time": 1798578000,
+          "time_str": "16:00",
+          "full_time": "2026-12-29 16:00 ET",
+          "open": 28020.75,
+          "high": 28026.75,
+          "low": 28009.75,
+          "close": 28013.25
+        },
+        {
+          "time": 1798578300,
+          "time_str": "16:05",
+          "full_time": "2026-12-29 16:05 ET",
+          "open": 28013.75,
+          "high": 28015.0,
+          "low": 27999.5,
+          "close": 28007.25
+        },
+        {
+          "time": 1798578600,
+          "time_str": "16:10",
+          "full_time": "2026-12-29 16:10 ET",
+          "open": 28007.0,
+          "high": 28008.25,
+          "low": 27998.5,
+          "close": 28000.25
+        },
+        {
+          "time": 1798578900,
+          "time_str": "16:15",
+          "full_time": "2026-12-29 16:15 ET",
+          "open": 28001.25,
+          "high": 28002.5,
+          "low": 27988.25,
+          "close": 27995.75
         }
       ]
     },
@@ -136789,20 +137032,20 @@
       "id": 158,
       "date": "2026-12-29",
       "entry_time": "2026-12-29 10:40 ET",
-      "exit_time": "2026-12-29 15:30 ET",
+      "exit_time": "2026-12-29 16:00 ET",
       "symbol": "MNQ=F",
       "direction": "SHORT",
       "entry": 28190.25,
-      "exit": 28028.75,
+      "exit": 28013.25,
       "sl": 28325.65,
       "tp": 27648.65,
       "risk_pts": 135.4,
       "outcome": "EOD_CLOSE",
-      "pnl_r": 1.193,
+      "pnl_r": 1.307,
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 90.13,
+      "cumulative_r": 90.34,
       "bars": [
         {
           "time": 1798552800,
@@ -137513,7 +137756,88 @@
           "open": 28016.5,
           "high": 28037.25,
           "low": 28012.0,
-          "close": 28028.75
+          "close": 28032.25
+        },
+        {
+          "time": 1798576500,
+          "time_str": "15:35",
+          "full_time": "2026-12-29 15:35 ET",
+          "open": 28031.75,
+          "high": 28034.0,
+          "low": 28019.25,
+          "close": 28019.75
+        },
+        {
+          "time": 1798576800,
+          "time_str": "15:40",
+          "full_time": "2026-12-29 15:40 ET",
+          "open": 28020.0,
+          "high": 28030.0,
+          "low": 28012.75,
+          "close": 28015.0
+        },
+        {
+          "time": 1798577100,
+          "time_str": "15:45",
+          "full_time": "2026-12-29 15:45 ET",
+          "open": 28014.75,
+          "high": 28021.0,
+          "low": 28000.75,
+          "close": 28004.0
+        },
+        {
+          "time": 1798577400,
+          "time_str": "15:50",
+          "full_time": "2026-12-29 15:50 ET",
+          "open": 28003.75,
+          "high": 28024.75,
+          "low": 27987.0,
+          "close": 27990.0
+        },
+        {
+          "time": 1798577700,
+          "time_str": "15:55",
+          "full_time": "2026-12-29 15:55 ET",
+          "open": 27989.5,
+          "high": 28033.5,
+          "low": 27987.0,
+          "close": 28020.25
+        },
+        {
+          "time": 1798578000,
+          "time_str": "16:00",
+          "full_time": "2026-12-29 16:00 ET",
+          "open": 28020.75,
+          "high": 28026.75,
+          "low": 28009.75,
+          "close": 28013.25
+        },
+        {
+          "time": 1798578300,
+          "time_str": "16:05",
+          "full_time": "2026-12-29 16:05 ET",
+          "open": 28013.75,
+          "high": 28015.0,
+          "low": 27999.5,
+          "close": 28007.25
+        },
+        {
+          "time": 1798578600,
+          "time_str": "16:10",
+          "full_time": "2026-12-29 16:10 ET",
+          "open": 28007.0,
+          "high": 28008.25,
+          "low": 27998.5,
+          "close": 28000.25
+        },
+        {
+          "time": 1798578900,
+          "time_str": "16:15",
+          "full_time": "2026-12-29 16:15 ET",
+          "open": 28001.25,
+          "high": 28002.5,
+          "low": 27988.25,
+          "close": 27995.75
         }
       ]
     },
@@ -137534,7 +137858,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 90.13,
+      "cumulative_r": 90.34,
       "bars": [
         {
           "time": 1792414800,
@@ -138347,7 +138671,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 89.13,
+      "cumulative_r": 89.34,
       "bars": [
         {
           "time": 1792414800,
@@ -139160,7 +139484,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 89.13,
+      "cumulative_r": 89.34,
       "bars": [
         {
           "time": 1792414800,
@@ -139973,7 +140297,7 @@
       "reason": "Sweep Asia Low + CISD",
       "trigger": "Asia Low",
       "confirmation": "CISD",
-      "cumulative_r": 90.2,
+      "cumulative_r": 90.41,
       "bars": [
         {
           "time": 1792501200,
@@ -140786,7 +141110,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 91.27,
+      "cumulative_r": 91.48,
       "bars": [
         {
           "time": 1792501200,
@@ -141599,7 +141923,7 @@
       "reason": "Sweep HTF Swing Low + CISD",
       "trigger": "HTF Swing Low",
       "confirmation": "CISD",
-      "cumulative_r": 92.34,
+      "cumulative_r": 92.55,
       "bars": [
         {
           "time": 1792501200,
@@ -142412,7 +142736,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 93.86,
+      "cumulative_r": 94.07,
       "bars": [
         {
           "time": 1792501200,
@@ -143225,7 +143549,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 95.11,
+      "cumulative_r": 95.32,
       "bars": [
         {
           "time": 1792501200,
@@ -144038,7 +144362,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 94.11,
+      "cumulative_r": 94.32,
       "bars": [
         {
           "time": 1792587600,
@@ -144851,7 +145175,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 98.11,
+      "cumulative_r": 98.32,
       "bars": [
         {
           "time": 1792587600,
@@ -145664,7 +145988,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 98.11,
+      "cumulative_r": 98.32,
       "bars": [
         {
           "time": 1792587600,
@@ -146477,7 +146801,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 98.11,
+      "cumulative_r": 98.32,
       "bars": [
         {
           "time": 1792674000,
@@ -147290,7 +147614,7 @@
       "reason": "Sweep London High + CISD",
       "trigger": "London High",
       "confirmation": "CISD",
-      "cumulative_r": 98.94,
+      "cumulative_r": 99.15,
       "bars": [
         {
           "time": 1792674000,
@@ -148103,7 +148427,7 @@
       "reason": "4H IFVG Tap (bullish)",
       "trigger": "4H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 98.94,
+      "cumulative_r": 99.15,
       "bars": [
         {
           "time": 1792674000,
@@ -148916,7 +149240,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 98.94,
+      "cumulative_r": 99.15,
       "bars": [
         {
           "time": 1793192400,
@@ -149729,7 +150053,7 @@
       "reason": "4H IFVG Tap (bearish)",
       "trigger": "4H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 102.94,
+      "cumulative_r": 103.15,
       "bars": [
         {
           "time": 1793192400,
@@ -150542,7 +150866,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 102.46,
+      "cumulative_r": 102.67,
       "bars": [
         {
           "time": 1793278800,
@@ -151355,7 +151679,7 @@
       "reason": "Sweep Asia Low + CISD",
       "trigger": "Asia Low",
       "confirmation": "CISD",
-      "cumulative_r": 101.46,
+      "cumulative_r": 101.67,
       "bars": [
         {
           "time": 1793278800,
@@ -152168,7 +152492,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 100.46,
+      "cumulative_r": 100.67,
       "bars": [
         {
           "time": 1793278800,
@@ -152981,7 +153305,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 104.46,
+      "cumulative_r": 104.67,
       "bars": [
         {
           "time": 1794492000,
@@ -153794,7 +154118,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 105.11,
+      "cumulative_r": 105.32,
       "bars": [
         {
           "time": 1794492000,
@@ -154607,7 +154931,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 109.11,
+      "cumulative_r": 109.32,
       "bars": [
         {
           "time": 1794578400,
@@ -155420,7 +155744,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 113.11,
+      "cumulative_r": 113.32,
       "bars": [
         {
           "time": 1794578400,
@@ -156233,7 +156557,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 112.11,
+      "cumulative_r": 112.32,
       "bars": [
         {
           "time": 1794924000,
@@ -157046,7 +157370,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 111.11,
+      "cumulative_r": 111.32,
       "bars": [
         {
           "time": 1794924000,
@@ -157859,7 +158183,7 @@
       "reason": "Sweep London High + CISD",
       "trigger": "London High",
       "confirmation": "CISD",
-      "cumulative_r": 112.25,
+      "cumulative_r": 112.46,
       "bars": [
         {
           "time": 1794924000,
@@ -158672,7 +158996,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 111.25,
+      "cumulative_r": 111.46,
       "bars": [
         {
           "time": 1794924000,
@@ -159485,7 +159809,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 111.25,
+      "cumulative_r": 111.46,
       "bars": [
         {
           "time": 1795096800,
@@ -160298,7 +160622,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 111.25,
+      "cumulative_r": 111.46,
       "bars": [
         {
           "time": 1795183200,
@@ -161111,7 +161435,7 @@
       "reason": "Sweep London High + CISD",
       "trigger": "London High",
       "confirmation": "CISD",
-      "cumulative_r": 115.25,
+      "cumulative_r": 115.46,
       "bars": [
         {
           "time": 1795183200,
@@ -161924,7 +162248,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 114.25,
+      "cumulative_r": 114.46,
       "bars": [
         {
           "time": 1795183200,
@@ -162737,7 +163061,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 114.25,
+      "cumulative_r": 114.46,
       "bars": [
         {
           "time": 1795789800,
@@ -163136,7 +163460,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 116.91,
+      "cumulative_r": 117.12,
       "bars": [
         {
           "time": 1795789800,
@@ -163535,7 +163859,7 @@
       "reason": "1H IFVG Tap (bearish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 120.91,
+      "cumulative_r": 121.12,
       "bars": [
         {
           "time": 1796133600,
@@ -164348,7 +164672,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 119.91,
+      "cumulative_r": 120.12,
       "bars": [
         {
           "time": 1796306400,
@@ -165161,7 +165485,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 118.91,
+      "cumulative_r": 119.12,
       "bars": [
         {
           "time": 1796306400,
@@ -165974,7 +166298,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 118.91,
+      "cumulative_r": 119.12,
       "bars": [
         {
           "time": 1796306400,
@@ -166787,7 +167111,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 117.91,
+      "cumulative_r": 118.12,
       "bars": [
         {
           "time": 1796306400,
@@ -167600,7 +167924,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 117.91,
+      "cumulative_r": 118.12,
       "bars": [
         {
           "time": 1796392800,
@@ -168413,7 +168737,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 117.91,
+      "cumulative_r": 118.12,
       "bars": [
         {
           "time": 1796392800,
@@ -169226,7 +169550,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 119.28,
+      "cumulative_r": 119.49,
       "bars": [
         {
           "time": 1796392800,
@@ -170039,7 +170363,7 @@
       "reason": "4H FVG Tap (bearish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 119.28,
+      "cumulative_r": 119.49,
       "bars": [
         {
           "time": 1796738400,
@@ -170852,7 +171176,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 119.28,
+      "cumulative_r": 119.49,
       "bars": [
         {
           "time": 1796911200,
@@ -171665,7 +171989,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 118.28,
+      "cumulative_r": 118.49,
       "bars": [
         {
           "time": 1796911200,
@@ -172478,7 +172802,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 117.28,
+      "cumulative_r": 117.49,
       "bars": [
         {
           "time": 1796911200,
@@ -173291,7 +173615,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 117.28,
+      "cumulative_r": 117.49,
       "bars": [
         {
           "time": 1796911200,
@@ -174104,7 +174428,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 117.28,
+      "cumulative_r": 117.49,
       "bars": [
         {
           "time": 1797861600,
@@ -174917,7 +175241,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 117.28,
+      "cumulative_r": 117.49,
       "bars": [
         {
           "time": 1798034400,
@@ -175730,7 +176054,7 @@
       "reason": "4H IFVG Tap (bullish)",
       "trigger": "4H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 116.28,
+      "cumulative_r": 116.49,
       "bars": [
         {
           "time": 1798034400,
@@ -176543,7 +176867,7 @@
       "reason": "1H FVG Tap (bearish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 116.28,
+      "cumulative_r": 116.49,
       "bars": [
         {
           "time": 1798034400,
@@ -177356,7 +177680,7 @@
       "reason": "1H IFVG Tap (bullish)",
       "trigger": "1H IFVG",
       "confirmation": "IFVG",
-      "cumulative_r": 116.28,
+      "cumulative_r": 116.49,
       "bars": [
         {
           "time": 1798034400,
@@ -178169,7 +178493,7 @@
       "reason": "4H FVG Tap (bullish)",
       "trigger": "4H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 118.64,
+      "cumulative_r": 118.85,
       "bars": [
         {
           "time": 1798122600,
@@ -178568,7 +178892,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 118.64,
+      "cumulative_r": 118.85,
       "bars": [
         {
           "time": 1798466400,
@@ -179381,7 +179705,7 @@
       "reason": "1H FVG Tap (bullish)",
       "trigger": "1H FVG",
       "confirmation": "FVG",
-      "cumulative_r": 121.3,
+      "cumulative_r": 121.51,
       "bars": [
         {
           "time": 1798466400,
@@ -180194,7 +180518,7 @@
       "reason": "Sweep London Low + CISD",
       "trigger": "London Low",
       "confirmation": "CISD",
-      "cumulative_r": 121.78,
+      "cumulative_r": 121.99,
       "bars": [
         {
           "time": 1798466400,
